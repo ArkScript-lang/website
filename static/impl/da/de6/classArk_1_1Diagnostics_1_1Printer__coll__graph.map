@@ -1,18 +1,18 @@
 <map id="Ark::Diagnostics::Printer" name="Ark::Diagnostics::Printer">
-<area shape="rect" id="Node000001" title="Source printer for diagnostics." alt="" coords="789,128,954,153"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="254,81,333,106"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="349,95,789,131,789,136,348,101"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="493,45,658,70"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="348,84,492,66,493,71,349,89"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,73,131,114"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="146,91,253,91,253,96,146,96"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="674,67,766,88,810,106,848,124,845,129,808,111,765,94,673,72"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="236,8,351,33"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="367,27,493,44,492,49,366,33"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="49,8,87,33"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="102,18,235,18,235,23,102,23"/>
-<area shape="rect" id="Node000007" href="$d5/db9/structArk_1_1Diagnostics_1_1Window.html" title=" " alt="" coords="489,158,662,184"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="678,158,788,146,789,152,678,163"/>
-<area shape="rect" id="Node000008" href="$d1/d92/structArk_1_1Diagnostics_1_1LineColorContextCounts.html" title=" " alt="" coords="485,208,666,249"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="679,201,765,177,836,151,838,156,766,182,681,206"/>
+<area shape="rect" id="Node000001" title="Source printer for diagnostics." alt="" coords="801,144,966,169"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="258,93,337,118"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="352,107,778,142,804,147,798,147,777,147,352,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="501,53,666,78"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="352,95,503,76,498,78,353,101"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,85,131,126"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="146,103,259,104,255,107,147,108"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="682,79,778,104,822,122,860,143,855,143,819,127,776,110,681,85"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="240,16,355,41"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="370,35,503,54,498,56,371,40"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="49,16,87,41"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="102,26,241,26,238,30,104,31"/>
+<area shape="rect" id="Node000007" href="$d5/db9/structArk_1_1Diagnostics_1_1Window.html" title=" " alt="" coords="497,174,670,200"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="686,174,777,165,804,165,798,165,778,170,686,179"/>
+<area shape="rect" id="Node000008" href="$d1/d92/structArk_1_1Diagnostics_1_1LineColorContextCounts.html" title=" " alt="" coords="493,224,674,265"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="689,224,776,201,854,170,859,169,778,206,690,229"/>
 </map>

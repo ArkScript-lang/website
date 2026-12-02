@@ -82,11 +82,14 @@ var namespaceArk_1_1internal =
     [ "PageCreationData", "d5/d76/structArk_1_1internal_1_1PageCreationData.html", "d5/d76/structArk_1_1internal_1_1PageCreationData" ],
     [ "Parser", "d9/d0c/classArk_1_1internal_1_1Parser.html", "d9/d0c/classArk_1_1internal_1_1Parser" ],
     [ "Pass", "da/d7b/classArk_1_1internal_1_1Pass.html", "da/d7b/classArk_1_1internal_1_1Pass" ],
+    [ "QualifiedName", "dc/dfa/structArk_1_1internal_1_1QualifiedName.html", "dc/dfa/structArk_1_1internal_1_1QualifiedName" ],
     [ "SavedState", "dd/d2a/structArk_1_1internal_1_1SavedState.html", "dd/d2a/structArk_1_1internal_1_1SavedState" ],
+    [ "ScopeAndOrigin", "d1/dbb/structArk_1_1internal_1_1ScopeAndOrigin.html", "d1/dbb/structArk_1_1internal_1_1ScopeAndOrigin" ],
     [ "ScopeResolver", "dd/d92/classArk_1_1internal_1_1ScopeResolver.html", "dd/d92/classArk_1_1internal_1_1ScopeResolver" ],
     [ "ScopeView", "d2/ddd/classArk_1_1internal_1_1ScopeView.html", "d2/ddd/classArk_1_1internal_1_1ScopeView" ],
     [ "SharedLibrary", "d0/d8a/classArk_1_1internal_1_1SharedLibrary.html", "d0/d8a/classArk_1_1internal_1_1SharedLibrary" ],
     [ "StaticScope", "d3/d8e/classArk_1_1internal_1_1StaticScope.html", "d3/d8e/classArk_1_1internal_1_1StaticScope" ],
+    [ "Statistics", "d2/db1/classArk_1_1internal_1_1Statistics.html", "d2/db1/classArk_1_1internal_1_1Statistics" ],
     [ "SymbolData", "d5/dbf/structArk_1_1internal_1_1SymbolData.html", "d5/dbf/structArk_1_1internal_1_1SymbolData" ],
     [ "SymbolExecutor", "d5/dae/classArk_1_1internal_1_1SymbolExecutor.html", "d5/dae/classArk_1_1internal_1_1SymbolExecutor" ],
     [ "TracedInstruction", "d4/d17/structArk_1_1internal_1_1TracedInstruction.html", "d4/d17/structArk_1_1internal_1_1TracedInstruction" ],
@@ -172,6 +175,13 @@ var namespaceArk_1_1internal =
       [ "Interpret", "dc/d0e/namespaceArk_1_1internal.html#a5f57ba1defe6a924d904c444e8891ec9aad79692ebd033933fada334aec61010b", null ],
       [ "Raw", "dc/d0e/namespaceArk_1_1internal.html#a5f57ba1defe6a924d904c444e8891ec9a65e65c8ab0d8609ce12fc68a03cb8e00", null ]
     ] ],
+    [ "QualifyingFailReason", "dc/d0e/namespaceArk_1_1internal.html#a02897f0404d57ede9cfd46b74460e974", [
+      [ "NotInSymbolList", "dc/d0e/namespaceArk_1_1internal.html#a02897f0404d57ede9cfd46b74460e974a0c0ab3252493becdb97e270311114a3e", null ],
+      [ "NeedPrefixing", "dc/d0e/namespaceArk_1_1internal.html#a02897f0404d57ede9cfd46b74460e974a58fcef0a27d68859533af82b95b77dde", null ]
+    ] ],
+    [ "Stats", "dc/d0e/namespaceArk_1_1internal.html#a81c054afbb941afc31ef2e70943d742d", [
+      [ "X", "dc/d0e/namespaceArk_1_1internal.html#a81c054afbb941afc31ef2e70943d742da02129bb861061d1a052c592e2dc6b383", null ]
+    ] ],
     [ "ValTableElemType", "dc/d0e/namespaceArk_1_1internal.html#ab6df8fad6f59b570c0818eff53db655f", [
       [ "Number", "dc/d0e/namespaceArk_1_1internal.html#ab6df8fad6f59b570c0818eff53db655fab2ee912b91d69b435159c7c3f6df7f5f", null ],
       [ "String", "dc/d0e/namespaceArk_1_1internal.html#ab6df8fad6f59b570c0818eff53db655fa27118326006d3829667a400ad23d5d98", null ],
@@ -192,12 +202,15 @@ var namespaceArk_1_1internal =
     [ "hookColor", "dc/d0e/namespaceArk_1_1internal.html#a7ce3ab98e01fe218abc001550a1c2feb", null ],
     [ "hookCompletion", "dc/d0e/namespaceArk_1_1internal.html#a7e86ab6e910dedf371dac09d3c25fa90", null ],
     [ "hookHint", "dc/d0e/namespaceArk_1_1internal.html#ac4cd27cb30a3c52fde19e4b98ff80cfd", null ],
+    [ "lowercasePrefix", "dc/d0e/namespaceArk_1_1internal.html#aa5565715d8762806e7bb8f2135604597", null ],
+    [ "messageNeedPrefixing", "dc/d0e/namespaceArk_1_1internal.html#a06044783fe9a9308c98e9636ec43e7b7", null ],
     [ "operator<", "dc/d0e/namespaceArk_1_1internal.html#a1d4820a017eccd02fc2a3a94ec8ed125", null ],
     [ "operator<", "dc/d0e/namespaceArk_1_1internal.html#a192a7594c550ac05950f06f88fc3a2cb", null ],
     [ "operator<", "dc/d0e/namespaceArk_1_1internal.html#accf5c2ce7ad3cf2c587764159a3ce17f", null ],
     [ "operator==", "dc/d0e/namespaceArk_1_1internal.html#a4ae76d80aa685c08d968bdf939a8f6ef", null ],
     [ "operator==", "dc/d0e/namespaceArk_1_1internal.html#a3e3e3c21f94b92a2b10cd7bee9198336", null ],
     [ "operator==", "dc/d0e/namespaceArk_1_1internal.html#af921a5e6b306137b62504cc5f3024f6f", null ],
+    [ "operator==", "dc/d0e/namespaceArk_1_1internal.html#ac48d2eb0b462ae58a52399fd6838e7ec", null ],
     [ "operator==", "dc/d0e/namespaceArk_1_1internal.html#a480d948db96bb221440921e404bc86d5", null ],
     [ "operator==", "dc/d0e/namespaceArk_1_1internal.html#a0f7d3921f94b4a6e7d531260cc09f953", null ],
     [ "operator==", "dc/d0e/namespaceArk_1_1internal.html#abeee3ef98f3d8a80de36361c88160aaf", null ],
@@ -210,7 +223,6 @@ var namespaceArk_1_1internal =
     [ "colors", "dc/d0e/namespaceArk_1_1internal.html#a7d005551398e8bf19ed7f2d3d9a8ddbb", null ],
     [ "errorKinds", "dc/d0e/namespaceArk_1_1internal.html#aaa682d6f1f934e445d419f306377a320", null ],
     [ "FirstOperator", "dc/d0e/namespaceArk_1_1internal.html#a575b53f0c4cd2dd6522a4e62638bd3fe", null ],
-    [ "HiddenSymbolSuffix", "dc/d0e/namespaceArk_1_1internal.html#a1ceb7fcfdd212ebc3b96f32103309246", null ],
     [ "InstructionNames", "dc/d0e/namespaceArk_1_1internal.html#ae2b36c02ef42de38fed953a630988add", null ],
     [ "IsAlnum", "dc/d0e/namespaceArk_1_1internal.html#a2cde4ef526ac2e48a4f9cb5665175eda", null ],
     [ "IsAlpha", "dc/d0e/namespaceArk_1_1internal.html#a45b150cafc61e205910f0220f6002dd6", null ],
@@ -222,5 +234,6 @@ var namespaceArk_1_1internal =
     [ "IsSpace", "dc/d0e/namespaceArk_1_1internal.html#aecb863cf131382c209737463d8dbb92f", null ],
     [ "IsSymbol", "dc/d0e/namespaceArk_1_1internal.html#ae6e9145a05adde607fa4fa3d370d31fd", null ],
     [ "keywords", "dc/d0e/namespaceArk_1_1internal.html#af04674c421b375325c6ef8261578b7b8", null ],
-    [ "nodeTypes", "dc/d0e/namespaceArk_1_1internal.html#ac5e3d8bccdab97783b9dda7b879c4fa5", null ]
+    [ "nodeTypes", "dc/d0e/namespaceArk_1_1internal.html#ac5e3d8bccdab97783b9dda7b879c4fa5", null ],
+    [ "StatNames", "dc/d0e/namespaceArk_1_1internal.html#af53402c4232850a46b3842f81bdb9beb", null ]
 ];

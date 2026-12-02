@@ -1,20 +1,11 @@
 var namespaceArk_1_1internal_1_1Builtins =
 [
-    [ "Async", "de/d5a/namespaceArk_1_1internal_1_1Builtins_1_1Async.html", [
-      [ "ARK_BUILTIN", "de/d5a/namespaceArk_1_1internal_1_1Builtins_1_1Async.html#a50173131089f1b1f0f69c19b707d37a7", null ],
-      [ "ARK_BUILTIN", "de/d5a/namespaceArk_1_1internal_1_1Builtins_1_1Async.html#acbd1e5e5b94f689fbfd746d840fbfb82", null ]
-    ] ],
-    [ "Bytecode", "d9/ddf/namespaceArk_1_1internal_1_1Builtins_1_1Bytecode.html", [
-      [ "ARK_BUILTIN", "d9/ddf/namespaceArk_1_1internal_1_1Builtins_1_1Bytecode.html#aba9f61ca26b73c54ee049a59d5eb74ad", null ]
-    ] ],
-    [ "Dict", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html", [
-      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a343b357f75aa4ca71cd88ba90568b75b", null ],
-      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#afdf3f7667425f155a55ae7aa0e855ca4", null ],
-      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#ac04f015876396b72084e74e7ab5ec708", null ],
-      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a18e7c7deb72ef97a635cfaeb5f9a8e44", null ],
-      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#abcab30326db469f3810adb961bdf57b5", null ],
-      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a095c3dfba1053677d475db130f98c63c", null ],
-      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a487703d2d02786aeac85ef53fb7030af", null ]
+    [ "List", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html", [
+      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a40de5a9685bbd94c1ab64ae37b37f724", null ],
+      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a56407dd62ee4d6aaa04e9cbc77da4ecf", null ],
+      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a24ea64003c3d98c1b413fcb32827137c", null ],
+      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a02e842beada131f7b66d658d32b58442", null ],
+      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#af1a8026bab95828bb250ab1fe5a7a49a", null ]
     ] ],
     [ "IO", "dc/d9d/namespaceArk_1_1internal_1_1Builtins_1_1IO.html", [
       [ "ARK_BUILTIN", "dc/d9d/namespaceArk_1_1internal_1_1Builtins_1_1IO.html#af25ec97a3da649fdf8cf8b9de07fa434", null ],
@@ -30,12 +21,27 @@ var namespaceArk_1_1internal_1_1Builtins =
       [ "ARK_BUILTIN", "dc/d9d/namespaceArk_1_1internal_1_1Builtins_1_1IO.html#adf7b42f49f66ae51956e92f2a277ef60", null ],
       [ "ARK_BUILTIN", "dc/d9d/namespaceArk_1_1internal_1_1Builtins_1_1IO.html#a32bed035c5af569df08e0de0b14b2b67", null ]
     ] ],
-    [ "List", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html", [
-      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a40de5a9685bbd94c1ab64ae37b37f724", null ],
-      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a56407dd62ee4d6aaa04e9cbc77da4ecf", null ],
-      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a24ea64003c3d98c1b413fcb32827137c", null ],
-      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#a02e842beada131f7b66d658d32b58442", null ],
-      [ "ARK_BUILTIN", "d0/d7b/namespaceArk_1_1internal_1_1Builtins_1_1List.html#af1a8026bab95828bb250ab1fe5a7a49a", null ]
+    [ "Time", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html", [
+      [ "ARK_BUILTIN", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html#a0b69b5aa32079cfd076fd5631c25b6bf", null ],
+      [ "ARK_BUILTIN", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html#aa3bf0314781f42c99da47c4a8a5cf3ca", null ],
+      [ "ARK_BUILTIN", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html#af11dd847fe0ea2146479a10531db30dc", null ]
+    ] ],
+    [ "System", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html", [
+      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#af1c6b40d4548576832c46fa99d02c9a3", null ],
+      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#ab83857eb9be0f9e68e6c55548d4a92a5", null ],
+      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#a13a11b93228a98b8b8c99fce70563957", null ],
+      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#a2cdf9c0c6f4254dd2051986a60740918", null ]
+    ] ],
+    [ "String", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html", [
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#ac08a4f8ce6a4010b9a5f9de77e0a6e43", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a4a31ceec2f73a58b731f8427b3b8f24b", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a0c7706920297aa60e8f11fc1aba3e74e", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#ad1ccd3c24fe3063614dd25b4e9a4f46c", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a72c281105e326f2f1d18a3a81535e235", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a7a9f2a7b99b7eb4ff89ed9074db53ddc", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#ad623a6c7d2441ee48a92ab03fd40280a", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a34e054292a64db9c3f2ed8ce7e030bf0", null ],
+      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a6ef3171a61b731b03b51f56a8b6b648b", null ]
     ] ],
     [ "Mathematics", "d0/d04/namespaceArk_1_1internal_1_1Builtins_1_1Mathematics.html", [
       [ "ARK_BUILTIN", "d0/d04/namespaceArk_1_1internal_1_1Builtins_1_1Mathematics.html#a0e4fc47c7e0c8f7c06b4141483eb259c", null ],
@@ -79,6 +85,22 @@ var namespaceArk_1_1internal_1_1Builtins =
       [ "pi_", "d0/d04/namespaceArk_1_1internal_1_1Builtins_1_1Mathematics.html#aa80ff6fe9f7412c94798c61688caf6a2", null ],
       [ "tau_", "d0/d04/namespaceArk_1_1internal_1_1Builtins_1_1Mathematics.html#a8ce8e0ebded8592d52db484cdff7a0f9", null ]
     ] ],
+    [ "Async", "de/d5a/namespaceArk_1_1internal_1_1Builtins_1_1Async.html", [
+      [ "ARK_BUILTIN", "de/d5a/namespaceArk_1_1internal_1_1Builtins_1_1Async.html#a50173131089f1b1f0f69c19b707d37a7", null ],
+      [ "ARK_BUILTIN", "de/d5a/namespaceArk_1_1internal_1_1Builtins_1_1Async.html#acbd1e5e5b94f689fbfd746d840fbfb82", null ]
+    ] ],
+    [ "Dict", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html", [
+      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a343b357f75aa4ca71cd88ba90568b75b", null ],
+      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#afdf3f7667425f155a55ae7aa0e855ca4", null ],
+      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#ac04f015876396b72084e74e7ab5ec708", null ],
+      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a18e7c7deb72ef97a635cfaeb5f9a8e44", null ],
+      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#abcab30326db469f3810adb961bdf57b5", null ],
+      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a095c3dfba1053677d475db130f98c63c", null ],
+      [ "ARK_BUILTIN", "d7/dff/namespaceArk_1_1internal_1_1Builtins_1_1Dict.html#a487703d2d02786aeac85ef53fb7030af", null ]
+    ] ],
+    [ "Bytecode", "d9/ddf/namespaceArk_1_1internal_1_1Builtins_1_1Bytecode.html", [
+      [ "ARK_BUILTIN", "d9/ddf/namespaceArk_1_1internal_1_1Builtins_1_1Bytecode.html#aba9f61ca26b73c54ee049a59d5eb74ad", null ]
+    ] ],
     [ "Operators", "d0/d89/namespaceArk_1_1internal_1_1Builtins_1_1Operators.html", [
       [ "ARK_BUILTIN", "d0/d89/namespaceArk_1_1internal_1_1Builtins_1_1Operators.html#a3a454fac90a0b3b5a16a4b430104faae", null ],
       [ "ARK_BUILTIN", "d0/d89/namespaceArk_1_1internal_1_1Builtins_1_1Operators.html#a5ce705d5524d0272f1e893a52936da62", null ],
@@ -105,28 +127,6 @@ var namespaceArk_1_1internal_1_1Builtins =
       [ "ARK_BUILTIN", "d0/d89/namespaceArk_1_1internal_1_1Builtins_1_1Operators.html#a78780be16f8ac7c7524046b53aa46d97", null ],
       [ "ARK_BUILTIN", "d0/d89/namespaceArk_1_1internal_1_1Builtins_1_1Operators.html#ab16b845670c6b0fe363fdec7ea11ce8d", null ],
       [ "ARK_BUILTIN", "d0/d89/namespaceArk_1_1internal_1_1Builtins_1_1Operators.html#a8045a144002e9e9691757dde12b1655b", null ]
-    ] ],
-    [ "String", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html", [
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#ac08a4f8ce6a4010b9a5f9de77e0a6e43", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a4a31ceec2f73a58b731f8427b3b8f24b", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a0c7706920297aa60e8f11fc1aba3e74e", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#ad1ccd3c24fe3063614dd25b4e9a4f46c", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a72c281105e326f2f1d18a3a81535e235", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a7a9f2a7b99b7eb4ff89ed9074db53ddc", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#ad623a6c7d2441ee48a92ab03fd40280a", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a34e054292a64db9c3f2ed8ce7e030bf0", null ],
-      [ "ARK_BUILTIN", "d9/ddd/namespaceArk_1_1internal_1_1Builtins_1_1String.html#a6ef3171a61b731b03b51f56a8b6b648b", null ]
-    ] ],
-    [ "System", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html", [
-      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#af1c6b40d4548576832c46fa99d02c9a3", null ],
-      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#ab83857eb9be0f9e68e6c55548d4a92a5", null ],
-      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#a13a11b93228a98b8b8c99fce70563957", null ],
-      [ "ARK_BUILTIN", "dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#a2cdf9c0c6f4254dd2051986a60740918", null ]
-    ] ],
-    [ "Time", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html", [
-      [ "ARK_BUILTIN", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html#a0b69b5aa32079cfd076fd5631c25b6bf", null ],
-      [ "ARK_BUILTIN", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html#aa3bf0314781f42c99da47c4a8a5cf3ca", null ],
-      [ "ARK_BUILTIN", "d5/d17/namespaceArk_1_1internal_1_1Builtins_1_1Time.html#af11dd847fe0ea2146479a10531db30dc", null ]
     ] ],
     [ "ARK_BUILTIN", "df/dda/namespaceArk_1_1internal_1_1Builtins.html#a551191ad4a2fa819851f2c3874ef18ba", null ],
     [ "builtins", "df/dda/namespaceArk_1_1internal_1_1Builtins.html#ae99a104c484192543989515d4eda8a5a", null ],

@@ -74,21 +74,21 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "@ref bitwise_module",
-"d1/d37/classArk_1_1State.html#a089414779937e7056ef29e94c914cde6",
-"d2/d90/classArk_1_1internal_1_1ImportSolver.html#a721da709e0c96fab29bafe28a2088f1a",
-"d3/d57/classArk_1_1internal_1_1ASTLowerer.html#a6071b16662ed3a7261d8065aaa745df4",
-"d3/df1/Welder_8cpp_source.html",
-"d5/db5/classArk_1_1internal_1_1MacroProcessor.html#a070d438071db132f38291c2f5689c084",
-"d7/da8/classArk_1_1Welder.html",
-"d8/d08/classArk_1_1BytecodeReader.html#a69ee1774c600b33e65c301fe3f1971fc",
-"d9/d2e/Formatter_8hpp.html#a7c0c094a0f8f18d0aeb72d9a0cbe7d47af80a4ad87fee7c9fdc19b7769495fdb5",
-"d9/df7/Dict_8hpp_source.html",
-"da/dc2/Conditional_8hpp.html",
-"dc/d0e/namespaceArk_1_1internal.html#af921a5e6b306137b62504cc5f3024f6f",
-"dc/dcb/namespaceArk_1_1internal_1_1Builtins_1_1System.html#ab83857eb9be0f9e68e6c55548d4a92a5",
-"de/d0c/structArk_1_1internal_1_1IsSymbol.html",
-"df/d85/CLI_2REPL_2Utils_8hpp.html#a7ce3ab98e01fe218abc001550a1c2feb"
+"d1/d37/classArk_1_1State.html#a1c5a97befeded7377e2bc2d7e51b0ea0",
+"d2/d93/classArk_1_1VM.html#a1e5a896042752f3434c22a297abfe255",
+"d3/d57/classArk_1_1internal_1_1ASTLowerer.html#a910cc008b41a3c30387c494e3a1ff79d",
+"d4/d04/classArk_1_1Procedure.html#a904107287c2a16c3f12437fe0ff77b76",
+"d5/db5/classArk_1_1internal_1_1MacroProcessor.html#ab6ee0aa448c350a3b6a0fd5a3240f47e",
+"d7/da8/classArk_1_1Welder.html#affcf8831abefd92e74a87efecdcd4f24",
+"d8/dbc/structArk_1_1internal_1_1ImportSolver_1_1ImportWithSource.html",
+"d9/dba/structArk_1_1Symbols.html#a5ed449cc71469d827bab38a8423ec6a5",
+"da/dde/structArk_1_1internal_1_1LocalsLocator_1_1Scope.html#a7435f311414185c7aad8c44dffed41d9",
+"dc/d26/structArk_1_1internal_1_1IR_1_1Block.html#a99a47372228853098099765cc941f030",
+"dc/dfa/structArk_1_1internal_1_1QualifiedName.html#a4a5e6902a9abaab2f51b861c531d9213",
+"de/d21/classArk_1_1internal_1_1LocalsLocator.html#aa7f0da75f7b41819fb7d5e6bd9bff37f",
+"functions_func_b.html"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+const SYNCONMSG = 'click to disable panel synchronization';
+const SYNCOFFMSG = 'click to enable panel synchronization';
+const LISTOFALLMEMBERS = 'List of all members';

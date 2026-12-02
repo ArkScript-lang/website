@@ -1,44 +1,44 @@
 <map id="/Users/fola/Documents/ArkScript/Ark/include/Ark/Compiler/ValTableElem.hpp" name="/Users/fola/Documents/ArkScript/Ark/include/Ark/Compiler/ValTableElem.hpp">
 <area shape="rect" id="Node000001" title="The basic value type handled by the compiler." alt="" coords="772,5,981,61"/>
 <area shape="rect" id="Node000002" href="$df/d86/IRCompiler_8hpp.html" title="Compile the intermediate representation to bytecode." alt="" coords="1026,109,1292,180"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="962,65,1070,106,1068,111,960,70"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="961,64,1072,108,1066,109,961,70"/>
 <area shape="rect" id="Node000014" href="$d0/d45/IRInliner_8hpp.html" title="Try to inline IR blocks." alt="" coords="172,109,437,180"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="757,56,450,112,438,114,437,109,449,106,756,51"/>
-<area shape="rect" id="Node000016" href="$d0/de2/IROptimizer_8hpp.html" title="Optimize IR based on IR entity grouped by 2 (or more)" alt="" coords="461,109,726,180"/>
-<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="792,70,685,111,683,106,791,65"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="754,55,450,112,439,114,436,109,449,106,758,52"/>
+<area shape="rect" id="Node000016" href="$d0/de2/IROptimizer_8hpp.html" title="Optimize IR based on IR entity grouped by 2 (or more)." alt="" coords="461,109,726,180"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="789,68,685,111,683,106,794,66"/>
 <area shape="rect" id="Node000018" href="$db/d08/ASTLowerer_8hpp.html" title=" " alt="" coords="751,116,1002,172"/>
-<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="879,76,879,116,874,116,874,76"/>
+<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="878,74,879,117,874,115,875,79"/>
 <area shape="rect" id="Node000020" href="$d9/d93/ValTableElem_8cpp.html" title=" " alt="" coords="1316,116,1503,172"/>
-<area shape="poly" id="edge22_Node000001_Node000020" title=" " alt="" coords="997,48,1145,73,1305,106,1330,113,1329,118,1304,112,1144,78,996,53"/>
+<area shape="poly" id="edge22_Node000001_Node000020" title=" " alt="" coords="996,48,1145,73,1305,106,1332,116,1327,116,1304,112,1144,78,997,53"/>
 <area shape="rect" id="Node000003" href="$de/d8e/Welder_8hpp.html" title="In charge of welding everything needed to compile code." alt="" coords="654,235,824,291"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1012,183,837,230,815,237,813,232,836,225,1011,178"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1009,181,837,230,815,237,813,232,836,225,1014,180"/>
 <area shape="rect" id="Node000013" href="$d1/dfa/IRCompiler_8cpp.html" title=" " alt="" coords="1100,228,1341,298"/>
-<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="1187,192,1205,226,1200,229,1182,195"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="1185,191,1205,228,1200,226,1183,196"/>
 <area shape="rect" id="Node000004" href="$d3/d7e/Ark_8hpp.html" title="Includes the needed files to start using ArkScript." alt="" coords="257,346,413,402"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="651,299,644,301,414,357,413,352,642,296,650,294"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="648,297,644,301,414,357,413,352,642,296,653,295"/>
 <area shape="rect" id="Node000007" href="$dc/dfd/JsonCompiler_8hpp.html" title=" " alt="" coords="465,346,621,402"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="678,301,593,348,591,343,676,296"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="679,298,593,348,591,343,674,300"/>
 <area shape="rect" id="Node000010" href="$d3/df1/Welder_8cpp.html" title=" " alt="" coords="645,346,833,402"/>
-<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="742,306,742,346,736,346,736,306"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="741,304,741,348,737,344,737,308"/>
 <area shape="rect" id="Node000011" href="$d0/da0/State_8cpp.html" title=" " alt="" coords="857,346,1045,402"/>
-<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="806,296,899,343,897,348,804,301"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="806,296,901,346,895,346,805,301"/>
 <area shape="rect" id="Node000012" href="$db/d7b/Debugger_8cpp.html" title=" " alt="" coords="1069,346,1257,402"/>
-<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="829,293,837,296,946,321,1057,344,1069,347,1068,352,1056,349,945,327,836,301,828,299"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="828,293,837,296,946,321,1057,344,1071,349,1066,349,1056,349,945,327,836,301,828,299"/>
 <area shape="rect" id="Node000005" href="$d1/d95/arkemscripten_2main_8cpp.html" title=" " alt="" coords="5,450,217,506"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="262,411,172,452,170,447,260,406"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="264,408,172,452,170,447,258,410"/>
 <area shape="rect" id="Node000006" href="$dc/d32/Ark_8cpp.html" title=" " alt="" coords="241,450,429,506"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="338,418,338,449,332,449,332,418"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="337,416,337,451,333,448,333,420"/>
 <area shape="rect" id="Node000008" href="$db/d71/JsonCompiler_8cpp.html" title=" " alt="" coords="453,450,633,506"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="546,418,546,449,540,449,540,418"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="545,416,545,451,541,448,541,420"/>
 <area shape="rect" id="Node000009" href="$d0/d46/arkscript_2main_8cpp.html" title=" " alt="" coords="657,450,837,506"/>
-<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="612,407,693,447,691,452,610,412"/>
-<area shape="poly" id="edge14_Node000014_Node000003" title=" " alt="" coords="453,178,644,225,666,232,664,237,642,230,451,183"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="612,407,695,450,690,449,611,412"/>
+<area shape="poly" id="edge14_Node000014_Node000003" title=" " alt="" coords="452,178,644,225,667,234,662,235,642,230,452,183"/>
 <area shape="rect" id="Node000015" href="$da/da2/IRInliner_8cpp.html" title=" " alt="" coords="124,228,365,298"/>
-<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="282,195,264,229,260,226,277,192"/>
-<area shape="poly" id="edge17_Node000016_Node000003" title=" " alt="" coords="650,187,707,233,704,237,647,192"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="281,191,264,229,260,226,278,196"/>
+<area shape="poly" id="edge17_Node000016_Node000003" title=" " alt="" coords="649,187,708,235,703,235,648,192"/>
 <area shape="rect" id="Node000017" href="$d0/da9/IROptimizer_8cpp.html" title=" " alt="" coords="389,228,630,298"/>
-<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="562,194,537,229,532,226,558,191"/>
-<area shape="poly" id="edge20_Node000018_Node000003" title=" " alt="" coords="835,184,773,237,769,232,831,180"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="562,191,536,229,533,225,558,194"/>
+<area shape="poly" id="edge20_Node000018_Node000003" title=" " alt="" coords="835,181,773,237,770,232,831,183"/>
 <area shape="rect" id="Node000019" href="$d2/d5e/ASTLowerer_8cpp.html" title=" " alt="" coords="848,235,1075,291"/>
-<area shape="poly" id="edge21_Node000018_Node000019" title=" " alt="" coords="907,183,944,233,940,236,903,186"/>
+<area shape="poly" id="edge21_Node000018_Node000019" title=" " alt="" coords="906,182,944,235,939,234,904,187"/>
 </map>

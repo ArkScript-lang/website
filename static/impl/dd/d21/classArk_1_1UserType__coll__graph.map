@@ -1,5 +1,5 @@
 <map id="Ark::UserType" name="Ark::UserType">
-<area shape="rect" id="Node000001" title="A class to be use C++ objects in ArkScript." alt="" coords="48,94,154,120"/>
+<area shape="rect" id="Node000001" title="A class to be use C++ objects in ArkScript." alt="" coords="48,102,154,128"/>
 <area shape="rect" id="Node000002" href="$d8/d70/structArk_1_1UserType_1_1ControlFuncs.html" title="A structure holding a bunch of pointers to different useful functions related to this usertype." alt="" coords="5,5,197,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,47,104,94,98,94,98,47"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,45,104,102,98,101,99,48"/>
 </map>

@@ -4,7 +4,7 @@ var classArk_1_1internal_1_1IROptimizer =
     [ "Condition_t", "da/d85/classArk_1_1internal_1_1IROptimizer.html#afdd4232b9221cce92a1335324e99b4ed", null ],
     [ "Entities", "da/d85/classArk_1_1internal_1_1IROptimizer.html#a5cc936b17a0f264419a15461a0619a42", null ],
     [ "Replacement_t", "da/d85/classArk_1_1internal_1_1IROptimizer.html#a99f1876c73a7163e7496db80cf0103d2", null ],
-    [ "IROptimizer", "da/d85/classArk_1_1internal_1_1IROptimizer.html#a2ebcd7ebe5f36fdd6f0f4a69bda8ceb9", null ],
+    [ "IROptimizer", "da/d85/classArk_1_1internal_1_1IROptimizer.html#a6e38179cbff698e1219dbec40ba9c498", null ],
     [ "canBeOptimisedSafely", "da/d85/classArk_1_1internal_1_1IROptimizer.html#a645bb68ab5265b1fb5d8d65747e4e3b5", null ],
     [ "intermediateRepresentation", "da/d85/classArk_1_1internal_1_1IROptimizer.html#a771ca5197076cef22a770bc1df359854", null ],
     [ "isNumberEqualTo", "da/d85/classArk_1_1internal_1_1IROptimizer.html#ace985761abac7e9cb1cc37d2c3d4e808", null ],

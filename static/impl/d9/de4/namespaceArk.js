@@ -97,6 +97,7 @@ var namespaceArk =
     [ "FeatureNameResolver", "d9/de4/namespaceArk.html#afeb889bdcb25a5cd5baa7f8316fccb49", null ],
     [ "FeatureTestFailOnException", "d9/de4/namespaceArk.html#a69c882fe0668cb21166e4616104c0480", null ],
     [ "FeatureVMDebugger", "d9/de4/namespaceArk.html#adbca54411dbcfb99cadfd503bb47e1de", null ],
+    [ "InstCountForInlining", "d9/de4/namespaceArk.html#a4bdd3de98eeca3f5b9dd9589d49b0ec0", null ],
     [ "MaxMacroProcessingDepth", "d9/de4/namespaceArk.html#a601127fdf466d46ddcc7d061bd4f7a34", null ],
     [ "MaxMacroUnificationDepth", "d9/de4/namespaceArk.html#a9bfec7edeabdb42ddee1327daa3ee186", null ],
     [ "MaxNestedNodes", "d9/de4/namespaceArk.html#a47ecd80bc50fcb29add2f0692a97b28b", null ],

@@ -32,7 +32,13 @@ digraph "/Users/fola/Documents/ArkScript/Ark/src/arkreactor/Compiler/Pass.cpp"
   Node13 [id="Node000013",label="unordered_map",height=0.2,width=0.4,color="grey60", fillcolor="#E0E0E0", style="filled",tooltip=" "];
   Node4 -> Node3 [id="edge13_Node000004_Node000003",color="steelblue1",style="solid",tooltip=" "];
   Node2 -> Node14 [id="edge14_Node000002_Node000014",color="steelblue1",style="solid",tooltip=" "];
-  Node14 [id="Node000014",label="ostream",height=0.2,width=0.4,color="grey60", fillcolor="#E0E0E0", style="filled",tooltip=" "];
-  Node1 -> Node15 [id="edge15_Node000001_Node000015",color="steelblue1",style="solid",tooltip=" "];
-  Node15 [id="Node000015",label="utility",height=0.2,width=0.4,color="grey60", fillcolor="#E0E0E0", style="filled",tooltip=" "];
+  Node14 [id="Node000014",label="Ark/Compiler/Statistics.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d6/de4/Statistics_8hpp.html",tooltip=" "];
+  Node14 -> Node9 [id="edge15_Node000014_Node000009",color="steelblue1",style="solid",tooltip=" "];
+  Node14 -> Node10 [id="edge16_Node000014_Node000010",color="steelblue1",style="solid",tooltip=" "];
+  Node14 -> Node12 [id="edge17_Node000014_Node000012",color="steelblue1",style="solid",tooltip=" "];
+  Node14 -> Node3 [id="edge18_Node000014_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node14 -> Node15 [id="edge19_Node000014_Node000015",color="steelblue1",style="solid",tooltip=" "];
+  Node15 [id="Node000015",label="Statistics.x",height=0.2,width=0.4,color="grey60", fillcolor="#E0E0E0", style="filled",tooltip=" "];
+  Node1 -> Node16 [id="edge20_Node000001_Node000016",color="steelblue1",style="solid",tooltip=" "];
+  Node16 [id="Node000016",label="utility",height=0.2,width=0.4,color="grey60", fillcolor="#E0E0E0", style="filled",tooltip=" "];
 }

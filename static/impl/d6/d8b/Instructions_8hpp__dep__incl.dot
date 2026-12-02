@@ -45,7 +45,7 @@ digraph "/Users/fola/Documents/ArkScript/Ark/include/Ark/Compiler/Instructions.h
   Node17 -> Node18 [id="edge21_Node000017_Node000018",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node18 [id="Node000018",label="/Users/fola/Documents\l/ArkScript/Ark/src/arkreactor\l/Compiler/IntermediateRepresentation\l/IRInliner.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$da/da2/IRInliner_8cpp.html",tooltip=" "];
   Node7 -> Node19 [id="edge22_Node000007_Node000019",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node19 [id="Node000019",label="/Users/fola/Documents\l/ArkScript/Ark/include\l/Ark/Compiler/IntermediateRepresentation\l/IROptimizer.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d0/de2/IROptimizer_8hpp.html",tooltip="Optimize IR based on IR entity grouped by 2 (or more)"];
+  Node19 [id="Node000019",label="/Users/fola/Documents\l/ArkScript/Ark/include\l/Ark/Compiler/IntermediateRepresentation\l/IROptimizer.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d0/de2/IROptimizer_8hpp.html",tooltip="Optimize IR based on IR entity grouped by 2 (or more)."];
   Node19 -> Node9 [id="edge23_Node000019_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node19 -> Node20 [id="edge24_Node000019_Node000020",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node20 [id="Node000020",label="/Users/fola/Documents\l/ArkScript/Ark/src/arkreactor\l/Compiler/IntermediateRepresentation\l/IROptimizer.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d0/da9/IROptimizer_8cpp.html",tooltip=" "];

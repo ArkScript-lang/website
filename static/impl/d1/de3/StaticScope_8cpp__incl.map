@@ -1,42 +1,47 @@
 <map id="/Users/fola/Documents/ArkScript/Ark/src/arkreactor/Compiler/NameResolution/StaticScope.cpp" name="/Users/fola/Documents/ArkScript/Ark/src/arkreactor/Compiler/NameResolution/StaticScope.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="798,5,1076,61"/>
-<area shape="rect" id="Node000002" href="$df/db8/StaticScope_8hpp.html" title="Static scopes (for functions, loops) and namespace scopes (for packages) definitions,..." alt="" coords="364,109,563,150"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="801,64,578,108,577,103,800,59"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="911,116,963,142"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="940,62,940,101,934,101,934,62"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="988,116,1062,142"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="964,60,1006,103,1002,107,961,63"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="1087,116,1179,142"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="995,59,1095,107,1093,112,993,64"/>
-<area shape="rect" id="Node000013" href="$d8/ddd/Common_8hpp.html" title="Common code for the compiler." alt="" coords="707,116,887,142"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="898,64,829,110,826,106,895,59"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="306,198,360,223"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="432,153,367,192,364,187,430,148"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="384,198,450,223"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="454,151,434,185,430,183,450,149"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="475,198,543,223"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="477,149,497,183,492,185,473,151"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="651,198,708,223"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="519,148,638,191,636,196,517,153"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="567,198,627,223"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="498,148,565,187,562,192,496,153"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="5,198,109,223"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="365,152,124,199,123,194,364,147"/>
-<area shape="rect" id="Node000009" href="$d5/d40/Platform_8hpp.html" title="ArkScript configuration macros." alt="" coords="132,198,283,223"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="401,153,263,195,261,190,399,148"/>
-<area shape="poly" id="edge15_Node000013_Node000006" title=" " alt="" coords="781,145,712,191,709,186,778,140"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="938,198,989,223"/>
-<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="824,140,926,188,924,193,822,145"/>
-<area shape="rect" id="Node000015" title=" " alt="" coords="981,271,1069,297"/>
-<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="854,140,940,164,978,179,1003,196,1020,225,1026,256,1021,257,1015,227,999,200,975,184,938,169,852,145"/>
-<area shape="rect" id="Node000016" title=" " alt="" coords="713,271,788,297"/>
-<area shape="poly" id="edge16_Node000013_Node000016" title=" " alt="" coords="795,143,774,198,759,257,754,256,769,197,790,141"/>
-<area shape="rect" id="Node000017" href="$d6/de9/Constants_8hpp.html" title="Constants used by ArkScript." alt="" coords="784,198,914,223"/>
-<area shape="poly" id="edge17_Node000013_Node000017" title=" " alt="" coords="807,141,835,183,830,186,803,144"/>
-<area shape="poly" id="edge18_Node000017_Node000015" title=" " alt="" coords="880,221,982,263,980,268,878,226"/>
-<area shape="poly" id="edge20_Node000017_Node000016" title=" " alt="" coords="834,226,781,264,777,260,831,222"/>
-<area shape="rect" id="Node000018" title=" " alt="" coords="815,271,867,297"/>
-<area shape="poly" id="edge19_Node000017_Node000018" title=" " alt="" coords="850,224,847,256,841,256,845,223"/>
-<area shape="rect" id="Node000019" title=" " alt="" coords="892,271,956,297"/>
-<area shape="poly" id="edge21_Node000017_Node000019" title=" " alt="" coords="864,222,902,259,899,263,860,226"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="807,5,1085,61"/>
+<area shape="rect" id="Node000002" href="$df/db8/StaticScope_8hpp.html" title="Static scopes (for functions, loops) and namespace scopes (for packages) definitions,..." alt="" coords="320,109,518,150"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="804,60,534,110,533,105,809,58"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="876,116,936,142"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="936,60,919,104,915,100,932,63"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="960,116,1012,142"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="959,59,977,104,972,101,956,64"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1037,116,1111,142"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="984,59,1048,108,1043,107,982,64"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1136,116,1228,142"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="1014,59,1140,111,1135,110,1014,64"/>
+<area shape="rect" id="Node000014" href="$d8/ddd/Common_8hpp.html" title="Common code for the compiler." alt="" coords="672,116,852,142"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="895,61,800,112,798,107,890,62"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="179,271,232,297"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="317,145,223,167,184,182,160,199,155,214,158,229,168,245,182,261,177,260,164,248,153,231,149,213,156,196,181,177,221,162,322,142"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="386,198,452,223"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="421,148,421,184,417,181,417,152"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="589,271,646,297"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="515,148,558,167,595,196,611,225,618,257,614,254,606,227,590,199,555,172,514,153"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="477,198,580,223"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="447,147,502,189,497,188,446,153"/>
+<area shape="rect" id="Node000007" href="$d5/d40/Platform_8hpp.html" title="ArkScript configuration macros." alt="" coords="5,271,156,297"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="317,140,233,162,189,178,149,200,118,228,96,260,92,256,114,224,146,195,187,173,232,157,322,138"/>
+<area shape="rect" id="Node000008" href="$d4/d32/Import_8hpp.html" title=" " alt="" coords="169,198,362,223"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="383,149,303,193,301,188,378,151"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="258,222,227,262,224,257,254,225"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="326,221,576,273,571,275,326,227"/>
+<area shape="poly" id="edge11_Node000008_Node000007" title=" " alt="" coords="237,224,127,268,125,263,232,223"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="256,271,324,297"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="271,221,283,258,279,256,268,226"/>
+<area shape="poly" id="edge19_Node000014_Node000005" title=" " alt="" coords="751,142,696,200,639,262,636,257,692,196,747,144"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="706,198,756,223"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="759,141,743,185,740,181,755,144"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="730,271,818,297"/>
+<area shape="poly" id="edge18_Node000014_Node000016" title=" " alt="" coords="765,140,771,197,774,257,770,254,766,198,761,145"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="842,271,916,297"/>
+<area shape="poly" id="edge20_Node000014_Node000017" title=" " alt="" coords="772,140,863,260,858,258,770,145"/>
+<area shape="rect" id="Node000018" href="$d6/de9/Constants_8hpp.html" title="Constants used by ArkScript." alt="" coords="882,198,1012,223"/>
+<area shape="poly" id="edge21_Node000014_Node000018" title=" " alt="" coords="791,140,907,191,902,191,790,145"/>
+<area shape="poly" id="edge22_Node000018_Node000016" title=" " alt="" coords="920,223,818,268,817,262,915,224"/>
+<area shape="poly" id="edge24_Node000018_Node000017" title=" " alt="" coords="938,223,902,263,900,258,933,225"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="941,271,993,297"/>
+<area shape="poly" id="edge23_Node000018_Node000019" title=" " alt="" coords="952,221,962,258,957,255,949,226"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="1018,271,1082,297"/>
+<area shape="poly" id="edge25_Node000018_Node000020" title=" " alt="" coords="965,221,1023,263,1018,262,964,226"/>
 </map>

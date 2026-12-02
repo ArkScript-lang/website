@@ -11,6 +11,7 @@ var dir_e4f19535f57335fb80a0267cec25bf70 =
     [ "Common.hpp", "d8/ddd/Common_8hpp.html", "d8/ddd/Common_8hpp" ],
     [ "Instructions.hpp", "d8/daa/Instructions_8hpp.html", "d8/daa/Instructions_8hpp" ],
     [ "Pass.hpp", "df/d5f/Pass_8hpp.html", "df/d5f/Pass_8hpp" ],
+    [ "Statistics.hpp", "d6/de4/Statistics_8hpp.html", "d6/de4/Statistics_8hpp" ],
     [ "ValTableElem.hpp", "dd/de7/ValTableElem_8hpp.html", "dd/de7/ValTableElem_8hpp" ],
     [ "Welder.hpp", "de/d8e/Welder_8hpp.html", "de/d8e/Welder_8hpp" ]
 ];

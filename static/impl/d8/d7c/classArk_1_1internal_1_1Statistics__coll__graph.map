@@ -1,0 +1,20 @@
+<map id="Ark::internal::Statistics" name="Ark::internal::Statistics">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1027,133,1181,158"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="727,83,892,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="907,114,1029,135,1024,135,907,120"/>
+<area shape="rect" id="Node000003" href="$df/d6b/structArk_1_1internal_1_1Statistics_1_1Measure.html" title=" " alt="" coords="368,8,523,49"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="538,32,617,42,699,58,765,82,759,82,698,63,617,47,539,37"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="180,16,259,41"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="275,26,370,27,365,29,276,31"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,8,131,49"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="145,26,182,27,177,30,147,31"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="388,110,503,136"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="518,116,729,107,724,108,519,122"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="200,140,239,165"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="254,145,390,130,385,131,255,151"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="391,182,500,208"/>
+<area shape="poly" id="edge9_Node000009_Node000007" title=" " alt="" coords="254,161,284,169,394,189,388,189,283,174,253,166"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="723,158,896,214"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="911,175,1003,163,1039,159,1044,159,1003,169,912,180"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="515,193,547,193,623,195,699,193,719,195,725,194,699,199,623,200,547,199,515,198"/>
+</map>

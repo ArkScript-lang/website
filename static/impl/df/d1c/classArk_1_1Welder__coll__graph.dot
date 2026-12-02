@@ -7,263 +7,483 @@ digraph "Ark::Welder"
   node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
   rankdir="LR";
   Node1 [id="Node000001",label="Ark::Welder",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="The welder joins all the compiler passes."];
-  Node2 -> Node1 [id="edge1_Node000001_Node000002",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_lib_env",fontcolor="grey" ];
+  Node2 -> Node1 [id="edge1_Node000001_Node000002",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_lib_env</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node2 [id="Node000002",label="std::vector\< std::filesystem\l::path \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node3 -> Node2 [id="edge2_Node000002_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::filesystem::\lpath \>",fontcolor="grey" ];
+  Node3 -> Node2 [id="edge2_Node000002_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::filesystem::</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;path &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node3 [id="Node000003",label="std::vector\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node4 -> Node3 [id="edge3_Node000003_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
+  Node4 -> Node3 [id="edge3_Node000003_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node4 [id="Node000004",label="T",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node5 -> Node1 [id="edge4_Node000001_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_imports",fontcolor="grey" ];
+  Node5 -> Node1 [id="edge4_Node000001_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_imports</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node5 [id="Node000005",label="std::vector\< std::string \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node6 -> Node5 [id="edge5_Node000005_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
+  Node6 -> Node5 [id="edge5_Node000005_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node6 [id="Node000006",label="std::string",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
   Node7 -> Node6 [id="edge6_Node000006_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node7 [id="Node000007",label="std::basic_string\<\l Char \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node3 -> Node5 [id="edge7_Node000005_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::string \>",fontcolor="grey" ];
-  Node8 -> Node1 [id="edge8_Node000001_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ir",fontcolor="grey" ];
+  Node3 -> Node5 [id="edge7_Node000005_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node8 -> Node1 [id="edge8_Node000001_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ir</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node8 [id="Node000008",label="std::vector\< Ark::internal\l::IR::Block \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node9 -> Node8 [id="edge9_Node000008_Node000009",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
+  Node9 -> Node8 [id="edge9_Node000008_Node000009",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node9 [id="Node000009",label="Ark::internal::IR::\lBlock",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/d26/structArk_1_1internal_1_1IR_1_1Block.html",tooltip="Block of IR entities, with attached metadata."];
-  Node10 -> Node9 [id="edge10_Node000009_Node000010",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" metadata",fontcolor="grey" ];
+  Node10 -> Node9 [id="edge10_Node000009_Node000010",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">metadata</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node10 [id="Node000010",label="Ark::internal::IR::\lBlock::Metadata",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$de/da7/structArk_1_1internal_1_1IR_1_1Block_1_1Metadata.html",tooltip=" "];
-  Node11 -> Node9 [id="edge11_Node000009_Node000011",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" data",fontcolor="grey" ];
+  Node11 -> Node9 [id="edge11_Node000009_Node000011",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">data</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
   Node11 [id="Node000011",label="std::vector\< Entity \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node12 -> Node11 [id="edge12_Node000011_Node000012",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node12 [id="Node000012",label="Ark::internal::IR::\lEntity",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html",tooltip=" "];
-  Node6 -> Node12 [id="edge13_Node000012_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" source_file",fontcolor="grey" ];
-  Node3 -> Node11 [id="edge14_Node000011_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Entity \>",fontcolor="grey" ];
-  Node3 -> Node8 [id="edge15_Node000008_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::IR\l::Block \>",fontcolor="grey" ];
-  Node13 -> Node1 [id="edge16_Node000001_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_bytecode",fontcolor="grey" ];
-  Node13 [id="Node000013",label="std::vector\< uint8_t \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node3 -> Node13 [id="edge17_Node000013_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< uint8_t \>",fontcolor="grey" ];
-  Node14 -> Node1 [id="edge18_Node000001_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_computed_ast",fontcolor="grey" ];
-  Node14 [id="Node000014",label="Ark::internal::Node",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/d9e/classArk_1_1internal_1_1Node.html",tooltip="A node of an Abstract Syntax Tree for ArkScript."];
-  Node15 -> Node14 [id="edge19_Node000014_Node000015",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_pos",fontcolor="grey" ];
-  Node15 [id="Node000015",label="Ark::internal::FileSpan",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/dda/structArk_1_1internal_1_1FileSpan.html",tooltip="Describes a span for a node/atom in a file, its start position and end position."];
-  Node16 -> Node15 [id="edge20_Node000015_Node000016",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" start",fontcolor="grey" ];
-  Node16 [id="Node000016",label="Ark::internal::FilePos",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d7/df6/structArk_1_1internal_1_1FilePos.html",tooltip=" "];
-  Node6 -> Node14 [id="edge21_Node000014_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_after_comment\nm_comment\nm_filename",fontcolor="grey" ];
-  Node17 -> Node1 [id="edge22_Node000001_Node000017",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_parser",fontcolor="grey" ];
-  Node17 [id="Node000017",label="Ark::internal::Parser",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d9/d0c/classArk_1_1internal_1_1Parser.html",tooltip=" "];
-  Node18 -> Node17 [id="edge23_Node000017_Node000018",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node18 [id="Node000018",label="Ark::internal::BaseParser",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d8/d00/classArk_1_1internal_1_1BaseParser.html",tooltip=" "];
-  Node6 -> Node18 [id="edge24_Node000018_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_filename\nm_str",fontcolor="grey" ];
-  Node19 -> Node18 [id="edge25_Node000018_Node000019",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_it_to_row",fontcolor="grey" ];
-  Node19 [id="Node000019",label="std::vector\< std::pair\l\< std::string::iterator,\l std::size_t \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node20 -> Node19 [id="edge26_Node000019_Node000020",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node20 [id="Node000020",label="std::pair\< std::string\l::iterator, std::size_t \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node21 -> Node20 [id="edge27_Node000020_Node000021",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" first_type",fontcolor="grey" ];
-  Node21 [id="Node000021",label="std::string::iterator",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node22 -> Node20 [id="edge28_Node000020_Node000022",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::string::iterator,\l std::size_t \>",fontcolor="grey" ];
-  Node22 [id="Node000022",label="std::pair\< T1, T2 \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node23 -> Node22 [id="edge29_Node000022_Node000023",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" first_type",fontcolor="grey" ];
-  Node23 [id="Node000023",label="T1",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node24 -> Node22 [id="edge30_Node000022_Node000024",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" second_type",fontcolor="grey" ];
-  Node24 [id="Node000024",label="T2",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node3 -> Node19 [id="edge31_Node000019_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::pair\< std::string\l::iterator, std::size_t \> \>",fontcolor="grey" ];
-  Node21 -> Node18 [id="edge32_Node000018_Node000021",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_it\nm_next_it",fontcolor="grey" ];
-  Node25 -> Node18 [id="edge33_Node000018_Node000025",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_sym",fontcolor="grey" ];
-  Node25 [id="Node000025",label="Ark::internal::utf8\l_char_t",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$df/d83/classArk_1_1internal_1_1utf8__char__t.html",tooltip=" "];
-  Node26 -> Node25 [id="edge34_Node000025_Node000026",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_repr",fontcolor="grey" ];
-  Node26 [id="Node000026",label="std::array\< unsigned\l char, 5 \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node27 -> Node26 [id="edge35_Node000026_Node000027",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< unsigned char, 5 \>",fontcolor="grey" ];
-  Node27 [id="Node000027",label="std::array\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node4 -> Node27 [id="edge36_Node000027_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node28 -> Node18 [id="edge37_Node000018_Node000028",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_filepos",fontcolor="grey" ];
-  Node28 [id="Node000028",label="Ark::internal::FilePosition",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d0e/structArk_1_1internal_1_1FilePosition.html",tooltip="Describe a position in a given file ; handled by the BaseParser."];
-  Node29 -> Node17 [id="edge38_Node000017_Node000029",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_logger",fontcolor="grey" ];
-  Node29 [id="Node000029",label="Ark::internal::Logger",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d6/d2f/classArk_1_1internal_1_1Logger.html",tooltip=" "];
-  Node6 -> Node29 [id="edge39_Node000029_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_name",fontcolor="grey" ];
-  Node30 -> Node29 [id="edge40_Node000029_Node000030",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_trace_starts",fontcolor="grey" ];
-  Node30 [id="Node000030",label="std::unordered_map\l\< std::string, std::\lchrono::time_point\< std\l::chrono::high_resolution\l_clock \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node6 -> Node30 [id="edge41_Node000030_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node31 -> Node30 [id="edge42_Node000030_Node000031",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::string, std\l::chrono::time_point\l\< std::chrono::high_resolution\l_clock \> \>",fontcolor="grey" ];
-  Node31 [id="Node000031",label="std::unordered_map\l\< K, T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node32 -> Node31 [id="edge43_Node000031_Node000032",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node32 [id="Node000032",label="K",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node4 -> Node31 [id="edge44_Node000031_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node5 -> Node29 [id="edge45_Node000029_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_active_traces",fontcolor="grey" ];
-  Node33 -> Node29 [id="edge46_Node000029_Node000033",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_stream",fontcolor="grey" ];
-  Node33 [id="Node000033",label="std::ostream",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node34 -> Node33 [id="edge47_Node000033_Node000034",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node34 [id="Node000034",label="std::basic_ostream\l\< Char \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node35 -> Node34 [id="edge48_Node000034_Node000035",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node35 [id="Node000035",label="std::basic_ios\< Char \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node36 -> Node35 [id="edge49_Node000035_Node000036",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node36 [id="Node000036",label="std::ios_base",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node14 -> Node17 [id="edge50_Node000017_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ast",fontcolor="grey" ];
-  Node37 -> Node17 [id="edge51_Node000017_Node000037",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_imports",fontcolor="grey" ];
-  Node37 [id="Node000037",label="std::vector\< Ark::internal\l::Import \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node38 -> Node37 [id="edge52_Node000037_Node000038",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node38 [id="Node000038",label="Ark::internal::Import",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d03/structArk_1_1internal_1_1Import.html",tooltip=" "];
-  Node6 -> Node38 [id="edge53_Node000038_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" prefix",fontcolor="grey" ];
-  Node5 -> Node38 [id="edge54_Node000038_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" package\nsymbols",fontcolor="grey" ];
-  Node3 -> Node37 [id="edge55_Node000037_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::Import \>",fontcolor="grey" ];
-  Node39 -> Node17 [id="edge56_Node000017_Node000039",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_parsers",fontcolor="grey" ];
-  Node39 [id="Node000039",label="std::vector\< std::function\l\< std::optional\< Ark::internal\l::Node \>(Ark::internal::FilePosition)\> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node3 -> Node39 [id="edge57_Node000039_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::function\< std\l::optional\< Ark::internal\l::Node \>(Ark::internal::\lFilePosition)\> \>",fontcolor="grey" ];
-  Node40 -> Node1 [id="edge58_Node000001_Node000040",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_import_solver",fontcolor="grey" ];
-  Node40 [id="Node000040",label="Ark::internal::ImportSolver",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d2/d90/classArk_1_1internal_1_1ImportSolver.html",tooltip=" "];
-  Node41 -> Node40 [id="edge59_Node000040_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node41 [id="Node000041",label="Ark::internal::Pass",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d7b/classArk_1_1internal_1_1Pass.html",tooltip="An interface to describe compiler passes."];
-  Node29 -> Node41 [id="edge60_Node000041_Node000029",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_logger",fontcolor="grey" ];
-  Node2 -> Node40 [id="edge61_Node000040_Node000002",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_libenv",fontcolor="grey" ];
-  Node14 -> Node40 [id="edge62_Node000040_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ast",fontcolor="grey" ];
-  Node42 -> Node40 [id="edge63_Node000040_Node000042",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_imports",fontcolor="grey" ];
-  Node42 [id="Node000042",label="std::stack\< Ark::internal\l::ImportSolver::ImportWithSource \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node43 -> Node42 [id="edge64_Node000042_Node000043",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node43 [id="Node000043",label="Ark::internal::ImportSolver\l::ImportWithSource",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d8/dbc/structArk_1_1internal_1_1ImportSolver_1_1ImportWithSource.html",tooltip=" "];
-  Node38 -> Node43 [id="edge65_Node000043_Node000038",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" import",fontcolor="grey" ];
-  Node44 -> Node42 [id="edge66_Node000042_Node000044",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::ImportSolver\l::ImportWithSource \>",fontcolor="grey" ];
-  Node44 [id="Node000044",label="std::stack\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node4 -> Node44 [id="edge67_Node000044_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node45 -> Node40 [id="edge68_Node000040_Node000045",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_packages",fontcolor="grey" ];
-  Node45 [id="Node000045",label="std::unordered_map\l\< std::string, Ark::\linternal::Package \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node6 -> Node45 [id="edge69_Node000045_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node46 -> Node45 [id="edge70_Node000045_Node000046",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node46 [id="Node000046",label="Ark::internal::Package",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d76/structArk_1_1internal_1_1Package.html",tooltip=" "];
-  Node14 -> Node46 [id="edge71_Node000046_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" ast",fontcolor="grey" ];
-  Node38 -> Node46 [id="edge72_Node000046_Node000038",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" import",fontcolor="grey" ];
-  Node31 -> Node45 [id="edge73_Node000045_Node000031",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::string, Ark\l::internal::Package \>",fontcolor="grey" ];
-  Node5 -> Node40 [id="edge74_Node000040_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_imported",fontcolor="grey" ];
-  Node47 -> Node1 [id="edge75_Node000001_Node000047",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_macro_processor",fontcolor="grey" ];
-  Node47 [id="Node000047",label="Ark::internal::MacroProcessor",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d5/db5/classArk_1_1internal_1_1MacroProcessor.html",tooltip="The class handling the macros definitions and calls, given an AST."];
-  Node41 -> Node47 [id="edge76_Node000047_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node14 -> Node47 [id="edge77_Node000047_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ast",fontcolor="grey" ];
-  Node48 -> Node47 [id="edge78_Node000047_Node000048",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_macros",fontcolor="grey" ];
-  Node48 [id="Node000048",label="std::vector\< Ark::internal\l::MacroScope \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node49 -> Node48 [id="edge79_Node000048_Node000049",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node49 [id="Node000049",label="Ark::internal::MacroScope",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d6/d42/classArk_1_1internal_1_1MacroScope.html",tooltip=" "];
-  Node50 -> Node49 [id="edge80_Node000049_Node000050",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_macros",fontcolor="grey" ];
-  Node50 [id="Node000050",label="std::unordered_map\l\< std::string, Ark::\linternal::Node \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node6 -> Node50 [id="edge81_Node000050_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node14 -> Node50 [id="edge82_Node000050_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node31 -> Node50 [id="edge83_Node000050_Node000031",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::string, Ark\l::internal::Node \>",fontcolor="grey" ];
-  Node3 -> Node48 [id="edge84_Node000048_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::MacroScope \>",fontcolor="grey" ];
-  Node51 -> Node47 [id="edge85_Node000047_Node000051",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_macros_being_applied",fontcolor="grey" ];
-  Node51 [id="Node000051",label="std::vector\< Ark::internal\l::Node \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node14 -> Node51 [id="edge86_Node000051_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node3 -> Node51 [id="edge87_Node000051_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::Node \>",fontcolor="grey" ];
-  Node52 -> Node47 [id="edge88_Node000047_Node000052",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_conditional_executor",fontcolor="grey" ];
-  Node52 [id="Node000052",label="std::shared_ptr\< Ark\l::internal::MacroExecutor \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node53 -> Node52 [id="edge89_Node000052_Node000053",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" ptr",fontcolor="grey" ];
-  Node53 [id="Node000053",label="Ark::internal::MacroExecutor",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d5/d8f/classArk_1_1internal_1_1MacroExecutor.html",tooltip="A class that applies macros in a Node."];
-  Node47 -> Node53 [id="edge90_Node000053_Node000047",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_processor",fontcolor="grey" ];
-  Node54 -> Node52 [id="edge91_Node000052_Node000054",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::MacroExecutor \>",fontcolor="grey" ];
-  Node54 [id="Node000054",label="std::shared_ptr\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node4 -> Node54 [id="edge92_Node000054_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" ptr",fontcolor="grey" ];
-  Node55 -> Node47 [id="edge93_Node000047_Node000055",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_executors",fontcolor="grey" ];
-  Node55 [id="Node000055",label="std::vector\< std::shared\l_ptr\< Ark::internal::MacroExecutor \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node52 -> Node55 [id="edge94_Node000055_Node000052",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node3 -> Node55 [id="edge95_Node000055_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::shared_ptr\<\l Ark::internal::MacroExecutor \> \>",fontcolor="grey" ];
-  Node50 -> Node47 [id="edge96_Node000047_Node000050",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_defined_functions",fontcolor="grey" ];
-  Node56 -> Node1 [id="edge97_Node000001_Node000056",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ast_optimizer",fontcolor="grey" ];
-  Node56 [id="Node000056",label="Ark::internal::Optimizer",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d7/da8/classArk_1_1internal_1_1Optimizer.html",tooltip="The ArkScript AST optimizer."];
-  Node41 -> Node56 [id="edge98_Node000056_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node14 -> Node56 [id="edge99_Node000056_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ast",fontcolor="grey" ];
-  Node57 -> Node56 [id="edge100_Node000056_Node000057",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_sym_appearances",fontcolor="grey" ];
-  Node57 [id="Node000057",label="std::unordered_map\l\< std::string, unsigned \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node6 -> Node57 [id="edge101_Node000057_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node31 -> Node57 [id="edge102_Node000057_Node000031",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::string, unsigned \>",fontcolor="grey" ];
-  Node58 -> Node1 [id="edge103_Node000001_Node000058",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_name_resolver",fontcolor="grey" ];
-  Node58 [id="Node000058",label="Ark::internal::NameResolutionPass",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d7/db8/classArk_1_1internal_1_1NameResolutionPass.html",tooltip=" "];
-  Node41 -> Node58 [id="edge104_Node000058_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node14 -> Node58 [id="edge105_Node000058_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ast",fontcolor="grey" ];
-  Node59 -> Node58 [id="edge106_Node000058_Node000059",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_defined_symbols\nm_language_symbols",fontcolor="grey" ];
-  Node59 [id="Node000059",label="std::unordered_set\l\< std::string \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node6 -> Node59 [id="edge107_Node000059_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node60 -> Node59 [id="edge108_Node000059_Node000060",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::string \>",fontcolor="grey" ];
-  Node60 [id="Node000060",label="std::unordered_set\< K \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node32 -> Node60 [id="edge109_Node000060_Node000032",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node51 -> Node58 [id="edge110_Node000058_Node000051",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_symbol_nodes",fontcolor="grey" ];
-  Node5 -> Node58 [id="edge111_Node000058_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_plugin_names",fontcolor="grey" ];
-  Node61 -> Node58 [id="edge112_Node000058_Node000061",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_scope_resolver",fontcolor="grey" ];
-  Node61 [id="Node000061",label="Ark::internal::ScopeResolver",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d92/classArk_1_1internal_1_1ScopeResolver.html",tooltip=" "];
-  Node62 -> Node61 [id="edge113_Node000061_Node000062",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_scopes",fontcolor="grey" ];
-  Node62 [id="Node000062",label="std::vector\< std::unique\l_ptr\< Ark::internal::StaticScope \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node63 -> Node62 [id="edge114_Node000062_Node000063",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node63 [id="Node000063",label="std::unique_ptr\< Ark\l::internal::StaticScope \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node64 -> Node63 [id="edge115_Node000063_Node000064",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" ptr",fontcolor="grey" ];
-  Node64 [id="Node000064",label="Ark::internal::StaticScope",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d3/d8e/classArk_1_1internal_1_1StaticScope.html",tooltip=" "];
-  Node65 -> Node64 [id="edge116_Node000064_Node000065",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_vars",fontcolor="grey" ];
-  Node65 [id="Node000065",label="std::unordered_set\l\< Ark::internal::Declaration \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node66 -> Node65 [id="edge117_Node000065_Node000066",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" keys",fontcolor="grey" ];
-  Node66 [id="Node000066",label="Ark::internal::Declaration",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d1/dcf/structArk_1_1internal_1_1Declaration.html",tooltip=" "];
-  Node6 -> Node66 [id="edge118_Node000066_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" name\noriginal_name",fontcolor="grey" ];
-  Node60 -> Node65 [id="edge119_Node000065_Node000060",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::Declaration \>",fontcolor="grey" ];
-  Node67 -> Node63 [id="edge120_Node000063_Node000067",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::StaticScope \>",fontcolor="grey" ];
-  Node67 [id="Node000067",label="std::unique_ptr\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node4 -> Node67 [id="edge121_Node000067_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" ptr",fontcolor="grey" ];
-  Node3 -> Node62 [id="edge122_Node000062_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::unique_ptr\<\l Ark::internal::StaticScope \> \>",fontcolor="grey" ];
-  Node29 -> Node1 [id="edge123_Node000001_Node000029",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_logger",fontcolor="grey" ];
-  Node68 -> Node1 [id="edge124_Node000001_Node000068",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_lowerer",fontcolor="grey" ];
-  Node68 [id="Node000068",label="Ark::internal::ASTLowerer",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d3/d57/classArk_1_1internal_1_1ASTLowerer.html",tooltip="The ArkScript AST to IR compiler."];
-  Node41 -> Node68 [id="edge125_Node000068_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node69 -> Node68 [id="edge126_Node000068_Node000069",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_locals_locator",fontcolor="grey" ];
-  Node69 [id="Node000069",label="Ark::internal::LocalsLocator",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$de/d21/classArk_1_1internal_1_1LocalsLocator.html",tooltip=" "];
-  Node70 -> Node69 [id="edge127_Node000069_Node000070",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_scopes",fontcolor="grey" ];
-  Node70 [id="Node000070",label="std::vector\< Ark::internal\l::LocalsLocator::Scope \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node71 -> Node70 [id="edge128_Node000070_Node000071",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node71 [id="Node000071",label="Ark::internal::LocalsLocator\l::Scope",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/dde/structArk_1_1internal_1_1LocalsLocator_1_1Scope.html",tooltip=" "];
-  Node72 -> Node71 [id="edge129_Node000071_Node000072",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" data",fontcolor="grey" ];
-  Node72 [id="Node000072",label="std::vector\< Ark::internal\l::LocalsLocator::Scope::Var \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node73 -> Node72 [id="edge130_Node000072_Node000073",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node73 [id="Node000073",label="Ark::internal::LocalsLocator\l::Scope::Var",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/deb/structArk_1_1internal_1_1LocalsLocator_1_1Scope_1_1Var.html",tooltip=" "];
-  Node6 -> Node73 [id="edge131_Node000073_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" name",fontcolor="grey" ];
-  Node3 -> Node72 [id="edge132_Node000072_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::LocalsLocator\l::Scope::Var \>",fontcolor="grey" ];
-  Node3 -> Node70 [id="edge133_Node000070_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::LocalsLocator\l::Scope \>",fontcolor="grey" ];
-  Node74 -> Node69 [id="edge134_Node000069_Node000074",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_drop_for_conds",fontcolor="grey" ];
-  Node74 [id="Node000074",label="std::vector\< std::size_t \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node3 -> Node74 [id="edge135_Node000074_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< std::size_t \>",fontcolor="grey" ];
-  Node5 -> Node68 [id="edge136_Node000068_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_symbols",fontcolor="grey" ];
-  Node75 -> Node68 [id="edge137_Node000068_Node000075",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_values",fontcolor="grey" ];
-  Node75 [id="Node000075",label="std::vector\< Ark::internal\l::ValTableElem \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node76 -> Node75 [id="edge138_Node000075_Node000076",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node76 [id="Node000076",label="Ark::internal::ValTableElem",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d8/dc4/structArk_1_1internal_1_1ValTableElem.html",tooltip="A Compiler Value class helper to handle multiple types."];
-  Node3 -> Node75 [id="edge139_Node000075_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::ValTable\lElem \>",fontcolor="grey" ];
-  Node8 -> Node68 [id="edge140_Node000068_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_code_pages\nm_temp_pages",fontcolor="grey" ];
-  Node77 -> Node68 [id="edge141_Node000068_Node000077",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_opened_vars",fontcolor="grey" ];
-  Node77 [id="Node000077",label="std::stack\< Ark::internal\l::ASTLowerer::Var \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node78 -> Node77 [id="edge142_Node000077_Node000078",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node78 [id="Node000078",label="Ark::internal::ASTLowerer::Var",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$df/d93/structArk_1_1internal_1_1ASTLowerer_1_1Var.html",tooltip=" "];
-  Node6 -> Node78 [id="edge143_Node000078_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" name",fontcolor="grey" ];
-  Node44 -> Node77 [id="edge144_Node000077_Node000044",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::ASTLowerer\l::Var \>",fontcolor="grey" ];
-  Node79 -> Node1 [id="edge145_Node000001_Node000079",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ir_inliner",fontcolor="grey" ];
-  Node79 [id="Node000079",label="Ark::internal::IRInliner",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d70/classArk_1_1internal_1_1IRInliner.html",tooltip=" "];
-  Node41 -> Node79 [id="edge146_Node000079_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node8 -> Node79 [id="edge147_Node000079_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ir",fontcolor="grey" ];
-  Node5 -> Node79 [id="edge148_Node000079_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_symbols",fontcolor="grey" ];
-  Node75 -> Node79 [id="edge149_Node000079_Node000075",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_values",fontcolor="grey" ];
-  Node80 -> Node79 [id="edge150_Node000079_Node000080",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_funcs",fontcolor="grey" ];
-  Node80 [id="Node000080",label="std::vector\< Ark::internal\l::BlockInfo \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node81 -> Node80 [id="edge151_Node000080_Node000081",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node81 [id="Node000081",label="Ark::internal::BlockInfo",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d1/df3/structArk_1_1internal_1_1BlockInfo.html",tooltip=" "];
-  Node6 -> Node81 [id="edge152_Node000081_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" name",fontcolor="grey" ];
-  Node3 -> Node80 [id="edge153_Node000080_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::BlockInfo \>",fontcolor="grey" ];
-  Node82 -> Node79 [id="edge154_Node000079_Node000082",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_symbols_data",fontcolor="grey" ];
-  Node82 [id="Node000082",label="std::unordered_map\l\< long, Ark::internal\l::SymbolData \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node83 -> Node82 [id="edge155_Node000082_Node000083",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node83 [id="Node000083",label="Ark::internal::SymbolData",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d5/dbf/structArk_1_1internal_1_1SymbolData.html",tooltip=" "];
-  Node6 -> Node83 [id="edge156_Node000083_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" name",fontcolor="grey" ];
-  Node31 -> Node82 [id="edge157_Node000082_Node000031",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< long, Ark::internal\l::SymbolData \>",fontcolor="grey" ];
-  Node84 -> Node1 [id="edge158_Node000001_Node000084",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ir_optimizer",fontcolor="grey" ];
-  Node84 [id="Node000084",label="Ark::internal::IROptimizer",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d85/classArk_1_1internal_1_1IROptimizer.html",tooltip=" "];
-  Node41 -> Node84 [id="edge159_Node000084_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node85 -> Node84 [id="edge160_Node000084_Node000085",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ruleset",fontcolor="grey" ];
-  Node85 [id="Node000085",label="std::vector\< Ark::internal\l::IROptimizer::Rule \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node86 -> Node85 [id="edge161_Node000085_Node000086",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" elements",fontcolor="grey" ];
-  Node86 [id="Node000086",label="Ark::internal::IROptimizer\l::Rule",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d1e/structArk_1_1internal_1_1IROptimizer_1_1Rule.html",tooltip=" "];
-  Node87 -> Node86 [id="edge162_Node000086_Node000087",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" expected",fontcolor="grey" ];
-  Node87 [id="Node000087",label="std::vector\< Instruction \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
-  Node3 -> Node87 [id="edge163_Node000087_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Instruction \>",fontcolor="grey" ];
-  Node3 -> Node85 [id="edge164_Node000085_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=" \< Ark::internal::IROptimizer\l::Rule \>",fontcolor="grey" ];
-  Node8 -> Node84 [id="edge165_Node000084_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ir",fontcolor="grey" ];
-  Node5 -> Node84 [id="edge166_Node000084_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_symbols",fontcolor="grey" ];
-  Node75 -> Node84 [id="edge167_Node000084_Node000075",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_values",fontcolor="grey" ];
-  Node88 -> Node1 [id="edge168_Node000001_Node000088",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ir_compiler",fontcolor="grey" ];
-  Node88 [id="Node000088",label="Ark::internal::IRCompiler",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d0/da1/classArk_1_1internal_1_1IRCompiler.html",tooltip=" "];
-  Node41 -> Node88 [id="edge169_Node000088_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node13 -> Node88 [id="edge170_Node000088_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_bytecode",fontcolor="grey" ];
-  Node8 -> Node88 [id="edge171_Node000088_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_ir",fontcolor="grey" ];
-  Node5 -> Node88 [id="edge172_Node000088_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=" m_filenames",fontcolor="grey" ];
+  Node3 -> Node11 [id="edge12_Node000011_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Entity &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node8 [id="edge13_Node000008_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::IR</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Block &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node12 -> Node1 [id="edge14_Node000001_Node000012",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_bytecode</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node12 [id="Node000012",label="std::vector\< uint8_t \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node3 -> Node12 [id="edge15_Node000012_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; uint8_t &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node13 -> Node1 [id="edge16_Node000001_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_computed_ast</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node13 [id="Node000013",label="Ark::internal::Node",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/d9e/classArk_1_1internal_1_1Node.html",tooltip="A node of an Abstract Syntax Tree for ArkScript."];
+  Node14 -> Node13 [id="edge17_Node000013_Node000014",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_pos</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node14 [id="Node000014",label="Ark::internal::FileSpan",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/dda/structArk_1_1internal_1_1FileSpan.html",tooltip="Describes a span for a node/atom in a file, its start position and end position."];
+  Node15 -> Node14 [id="edge18_Node000014_Node000015",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">start</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node15 [id="Node000015",label="Ark::internal::FilePos",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d7/df6/structArk_1_1internal_1_1FilePos.html",tooltip=" "];
+  Node6 -> Node13 [id="edge19_Node000013_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_after_comment</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_comment</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_filename</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node16 -> Node1 [id="edge20_Node000001_Node000016",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_stats</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node16 [id="Node000016",label="Ark::internal::Statistics",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d2/db1/classArk_1_1internal_1_1Statistics.html",tooltip=" "];
+  Node17 -> Node16 [id="edge21_Node000016_Node000017",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_measures</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node17 [id="Node000017",label="std::vector\< Ark::internal\l::Statistics::Measure \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node18 -> Node17 [id="edge22_Node000017_Node000018",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node18 [id="Node000018",label="Ark::internal::Statistics\l::Measure",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$df/d6b/structArk_1_1internal_1_1Statistics_1_1Measure.html",tooltip=" "];
+  Node6 -> Node18 [id="edge23_Node000018_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">name</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node17 [id="edge24_Node000017_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::Statistics</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Measure &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node19 -> Node16 [id="edge25_Node000016_Node000019",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_counts</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node19 [id="Node000019",label="std::array\< long, static\l_cast\< std::size_t \>(Stats\l::Count)\>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node20 -> Node19 [id="edge26_Node000019_Node000020",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; long, static_cast</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;&lt; std::size_t &gt;(Stats</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Count)&gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node20 [id="Node000020",label="std::array\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node4 -> Node20 [id="edge27_Node000020_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node21 -> Node1 [id="edge28_Node000001_Node000021",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_parser</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node21 [id="Node000021",label="Ark::internal::Parser",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d9/d0c/classArk_1_1internal_1_1Parser.html",tooltip=" "];
+  Node22 -> Node21 [id="edge29_Node000021_Node000022",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node22 [id="Node000022",label="Ark::internal::BaseParser",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d8/d00/classArk_1_1internal_1_1BaseParser.html",tooltip=" "];
+  Node6 -> Node22 [id="edge30_Node000022_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_filename</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_str</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node23 -> Node22 [id="edge31_Node000022_Node000023",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_it_to_row</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node23 [id="Node000023",label="std::vector\< std::pair\l\< std::string::iterator,\l std::size_t \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node24 -> Node23 [id="edge32_Node000023_Node000024",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node24 [id="Node000024",label="std::pair\< std::string\l::iterator, std::size_t \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node25 -> Node24 [id="edge33_Node000024_Node000025",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">first_type</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node25 [id="Node000025",label="std::string::iterator",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node26 -> Node24 [id="edge34_Node000024_Node000026",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string::iterator,</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp; std::size_t &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node26 [id="Node000026",label="std::pair\< T1, T2 \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node27 -> Node26 [id="edge35_Node000026_Node000027",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">first_type</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node27 [id="Node000027",label="T1",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node28 -> Node26 [id="edge36_Node000026_Node000028",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">second_type</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node28 [id="Node000028",label="T2",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node3 -> Node23 [id="edge37_Node000023_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::pair&lt; std::string</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::iterator, std::size_t &gt; &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node25 -> Node22 [id="edge38_Node000022_Node000025",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_it</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_next_it</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node29 -> Node22 [id="edge39_Node000022_Node000029",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_sym</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node29 [id="Node000029",label="Ark::internal::utf8\l_char_t",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$df/d83/classArk_1_1internal_1_1utf8__char__t.html",tooltip=" "];
+  Node30 -> Node29 [id="edge40_Node000029_Node000030",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_repr</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node30 [id="Node000030",label="std::array\< unsigned\l char, 5 \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node20 -> Node30 [id="edge41_Node000030_Node000020",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; unsigned char, 5 &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node31 -> Node22 [id="edge42_Node000022_Node000031",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_filepos</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node31 [id="Node000031",label="Ark::internal::FilePosition",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d0e/structArk_1_1internal_1_1FilePosition.html",tooltip="Describe a position in a given file ; handled by the BaseParser."];
+  Node32 -> Node21 [id="edge43_Node000021_Node000032",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_logger</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node32 [id="Node000032",label="Ark::internal::Logger",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d6/d2f/classArk_1_1internal_1_1Logger.html",tooltip=" "];
+  Node6 -> Node32 [id="edge44_Node000032_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_name</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node33 -> Node32 [id="edge45_Node000032_Node000033",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_trace_starts</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node33 [id="Node000033",label="std::unordered_map\l\< std::string, std::\lchrono::time_point\< std\l::chrono::high_resolution\l_clock \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node6 -> Node33 [id="edge46_Node000033_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node34 -> Node33 [id="edge47_Node000033_Node000034",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string, std</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::chrono::time_point</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;&lt; std::chrono::high_resolution</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;_clock &gt; &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node34 [id="Node000034",label="std::unordered_map\l\< K, T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node35 -> Node34 [id="edge48_Node000034_Node000035",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node35 [id="Node000035",label="K",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node4 -> Node34 [id="edge49_Node000034_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node32 [id="edge50_Node000032_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_active_traces</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node36 -> Node32 [id="edge51_Node000032_Node000036",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_stream</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node36 [id="Node000036",label="std::ostream",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node37 -> Node36 [id="edge52_Node000036_Node000037",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node37 [id="Node000037",label="std::basic_ostream\l\< Char \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node38 -> Node37 [id="edge53_Node000037_Node000038",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node38 [id="Node000038",label="std::basic_ios\< Char \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node39 -> Node38 [id="edge54_Node000038_Node000039",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node39 [id="Node000039",label="std::ios_base",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node13 -> Node21 [id="edge55_Node000021_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ast</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node40 -> Node21 [id="edge56_Node000021_Node000040",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_imports</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node40 [id="Node000040",label="std::vector\< Ark::internal\l::Import \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node41 -> Node40 [id="edge57_Node000040_Node000041",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node41 [id="Node000041",label="Ark::internal::Import",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d03/structArk_1_1internal_1_1Import.html",tooltip=" "];
+  Node6 -> Node41 [id="edge58_Node000041_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">package</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">prefix</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node41 [id="edge59_Node000041_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">segments</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">symbols</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node40 [id="edge60_Node000040_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::Import &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node42 -> Node21 [id="edge61_Node000021_Node000042",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_parsers</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node42 [id="Node000042",label="std::vector\< std::function\l\< std::optional\< Ark::internal\l::Node \>(Ark::internal::FilePosition)\> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node3 -> Node42 [id="edge62_Node000042_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::function&lt; std</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::optional&lt; Ark::internal</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Node &gt;(Ark::internal::</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;FilePosition)&gt; &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node43 -> Node1 [id="edge63_Node000001_Node000043",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_import_solver</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node43 [id="Node000043",label="Ark::internal::ImportSolver",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d2/d90/classArk_1_1internal_1_1ImportSolver.html",tooltip=" "];
+  Node44 -> Node43 [id="edge64_Node000043_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node44 [id="Node000044",label="Ark::internal::Pass",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d7b/classArk_1_1internal_1_1Pass.html",tooltip="An interface to describe compiler passes."];
+  Node32 -> Node44 [id="edge65_Node000044_Node000032",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_logger</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node16 -> Node44 [id="edge66_Node000044_Node000016",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_stats</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node2 -> Node43 [id="edge67_Node000043_Node000002",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_libenv</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node13 -> Node43 [id="edge68_Node000043_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ast</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node45 -> Node43 [id="edge69_Node000043_Node000045",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_imports</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node45 [id="Node000045",label="std::stack\< Ark::internal\l::ImportSolver::ImportWithSource \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node46 -> Node45 [id="edge70_Node000045_Node000046",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node46 [id="Node000046",label="Ark::internal::ImportSolver\l::ImportWithSource",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d8/dbc/structArk_1_1internal_1_1ImportSolver_1_1ImportWithSource.html",tooltip=" "];
+  Node6 -> Node46 [id="edge71_Node000046_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">package</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node41 -> Node46 [id="edge72_Node000046_Node000041",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">import</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node47 -> Node45 [id="edge73_Node000045_Node000047",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::ImportSolver</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::ImportWithSource &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node47 [id="Node000047",label="std::stack\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node4 -> Node47 [id="edge74_Node000047_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node48 -> Node43 [id="edge75_Node000043_Node000048",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_packages</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node48 [id="Node000048",label="std::unordered_map\l\< std::string, Ark::\linternal::Package \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node6 -> Node48 [id="edge76_Node000048_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node49 -> Node48 [id="edge77_Node000048_Node000049",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node49 [id="Node000049",label="Ark::internal::Package",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d76/structArk_1_1internal_1_1Package.html",tooltip=" "];
+  Node13 -> Node49 [id="edge78_Node000049_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">ast</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node41 -> Node49 [id="edge79_Node000049_Node000041",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">import</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node34 -> Node48 [id="edge80_Node000048_Node000034",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string, Ark</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::internal::Package &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node43 [id="edge81_Node000043_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_imported</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node50 -> Node43 [id="edge82_Node000043_Node000050",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_package_to_imports</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node50 [id="Node000050",label="std::unordered_map\l\< std::string, std::\lvector\< Ark::internal\l::Import \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node6 -> Node50 [id="edge83_Node000050_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node40 -> Node50 [id="edge84_Node000050_Node000040",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node34 -> Node50 [id="edge85_Node000050_Node000034",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string, std</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::vector&lt; Ark::internal</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Import &gt; &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node51 -> Node1 [id="edge86_Node000001_Node000051",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_macro_processor</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node51 [id="Node000051",label="Ark::internal::MacroProcessor",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d5/db5/classArk_1_1internal_1_1MacroProcessor.html",tooltip="The class handling the macros definitions and calls, given an AST."];
+  Node44 -> Node51 [id="edge87_Node000051_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node13 -> Node51 [id="edge88_Node000051_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ast</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node52 -> Node51 [id="edge89_Node000051_Node000052",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_macros</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node52 [id="Node000052",label="std::vector\< Ark::internal\l::MacroScope \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node53 -> Node52 [id="edge90_Node000052_Node000053",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node53 [id="Node000053",label="Ark::internal::MacroScope",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d6/d42/classArk_1_1internal_1_1MacroScope.html",tooltip=" "];
+  Node54 -> Node53 [id="edge91_Node000053_Node000054",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_macros</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node54 [id="Node000054",label="std::unordered_map\l\< std::string, Ark::\linternal::Node \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node6 -> Node54 [id="edge92_Node000054_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node13 -> Node54 [id="edge93_Node000054_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node34 -> Node54 [id="edge94_Node000054_Node000034",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string, Ark</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::internal::Node &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node52 [id="edge95_Node000052_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::MacroScope &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node55 -> Node51 [id="edge96_Node000051_Node000055",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_macros_being_applied</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node55 [id="Node000055",label="std::vector\< Ark::internal\l::Node \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node13 -> Node55 [id="edge97_Node000055_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node55 [id="edge98_Node000055_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::Node &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node56 -> Node51 [id="edge99_Node000051_Node000056",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_conditional_executor</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node56 [id="Node000056",label="std::shared_ptr\< Ark\l::internal::MacroExecutor \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node57 -> Node56 [id="edge100_Node000056_Node000057",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">ptr</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node57 [id="Node000057",label="Ark::internal::MacroExecutor",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d5/d8f/classArk_1_1internal_1_1MacroExecutor.html",tooltip="A class that applies macros in a Node."];
+  Node51 -> Node57 [id="edge101_Node000057_Node000051",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_processor</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node58 -> Node56 [id="edge102_Node000056_Node000058",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::MacroExecutor &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node58 [id="Node000058",label="std::shared_ptr\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node4 -> Node58 [id="edge103_Node000058_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">ptr</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node59 -> Node51 [id="edge104_Node000051_Node000059",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_executors</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node59 [id="Node000059",label="std::vector\< std::shared\l_ptr\< Ark::internal::MacroExecutor \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node56 -> Node59 [id="edge105_Node000059_Node000056",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node59 [id="edge106_Node000059_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::shared_ptr&lt;</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp; Ark::internal::MacroExecutor &gt; &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node54 -> Node51 [id="edge107_Node000051_Node000054",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_defined_functions</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node60 -> Node1 [id="edge108_Node000001_Node000060",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ast_optimizer</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node60 [id="Node000060",label="Ark::internal::Optimizer",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d7/da8/classArk_1_1internal_1_1Optimizer.html",tooltip="The ArkScript AST optimizer."];
+  Node44 -> Node60 [id="edge109_Node000060_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node13 -> Node60 [id="edge110_Node000060_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ast</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node61 -> Node60 [id="edge111_Node000060_Node000061",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_sym_appearances</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node61 [id="Node000061",label="std::unordered_map\l\< std::string, unsigned \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node6 -> Node61 [id="edge112_Node000061_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node34 -> Node61 [id="edge113_Node000061_Node000034",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string, unsigned &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node62 -> Node1 [id="edge114_Node000001_Node000062",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_name_resolver</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node62 [id="Node000062",label="Ark::internal::NameResolutionPass",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d7/db8/classArk_1_1internal_1_1NameResolutionPass.html",tooltip=" "];
+  Node44 -> Node62 [id="edge115_Node000062_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node13 -> Node62 [id="edge116_Node000062_Node000013",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ast</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node63 -> Node62 [id="edge117_Node000062_Node000063",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_defined_symbols</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_language_symbols</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node63 [id="Node000063",label="std::unordered_set\l\< std::string \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node6 -> Node63 [id="edge118_Node000063_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node64 -> Node63 [id="edge119_Node000063_Node000064",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::string &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node64 [id="Node000064",label="std::unordered_set\< K \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node35 -> Node64 [id="edge120_Node000064_Node000035",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node55 -> Node62 [id="edge121_Node000062_Node000055",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_symbol_nodes</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node62 [id="edge122_Node000062_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_plugin_names</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node65 -> Node62 [id="edge123_Node000062_Node000065",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_scope_resolver</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node65 [id="Node000065",label="Ark::internal::ScopeResolver",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d92/classArk_1_1internal_1_1ScopeResolver.html",tooltip=" "];
+  Node66 -> Node65 [id="edge124_Node000065_Node000066",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_scopes</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node66 [id="Node000066",label="std::vector\< std::unique\l_ptr\< Ark::internal::StaticScope \> \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node67 -> Node66 [id="edge125_Node000066_Node000067",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node67 [id="Node000067",label="std::unique_ptr\< Ark\l::internal::StaticScope \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node68 -> Node67 [id="edge126_Node000067_Node000068",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">ptr</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node68 [id="Node000068",label="Ark::internal::StaticScope",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d3/d8e/classArk_1_1internal_1_1StaticScope.html",tooltip=" "];
+  Node69 -> Node68 [id="edge127_Node000068_Node000069",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_vars</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node69 [id="Node000069",label="std::unordered_set\l\< Ark::internal::Declaration \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node70 -> Node69 [id="edge128_Node000069_Node000070",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">keys</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node70 [id="Node000070",label="Ark::internal::Declaration",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d1/dcf/structArk_1_1internal_1_1Declaration.html",tooltip=" "];
+  Node6 -> Node70 [id="edge129_Node000070_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">name</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">original_name</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node64 -> Node69 [id="edge130_Node000069_Node000064",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::Declaration &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node71 -> Node67 [id="edge131_Node000067_Node000071",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::StaticScope &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node71 [id="Node000071",label="std::unique_ptr\< T \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node4 -> Node71 [id="edge132_Node000071_Node000004",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">ptr</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node66 [id="edge133_Node000066_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::unique_ptr&lt;</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp; Ark::internal::StaticScope &gt; &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node32 -> Node1 [id="edge134_Node000001_Node000032",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_logger</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node72 -> Node1 [id="edge135_Node000001_Node000072",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_lowerer</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node72 [id="Node000072",label="Ark::internal::ASTLowerer",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d3/d57/classArk_1_1internal_1_1ASTLowerer.html",tooltip="The ArkScript AST to IR compiler."];
+  Node44 -> Node72 [id="edge136_Node000072_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node73 -> Node72 [id="edge137_Node000072_Node000073",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_locals_locator</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node73 [id="Node000073",label="Ark::internal::LocalsLocator",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$de/d21/classArk_1_1internal_1_1LocalsLocator.html",tooltip=" "];
+  Node74 -> Node73 [id="edge138_Node000073_Node000074",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_scopes</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node74 [id="Node000074",label="std::vector\< Ark::internal\l::LocalsLocator::Scope \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node75 -> Node74 [id="edge139_Node000074_Node000075",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node75 [id="Node000075",label="Ark::internal::LocalsLocator\l::Scope",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/dde/structArk_1_1internal_1_1LocalsLocator_1_1Scope.html",tooltip=" "];
+  Node76 -> Node75 [id="edge140_Node000075_Node000076",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">data</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node76 [id="Node000076",label="std::vector\< Ark::internal\l::LocalsLocator::Scope::Var \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node77 -> Node76 [id="edge141_Node000076_Node000077",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node77 [id="Node000077",label="Ark::internal::LocalsLocator\l::Scope::Var",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dc/deb/structArk_1_1internal_1_1LocalsLocator_1_1Scope_1_1Var.html",tooltip=" "];
+  Node6 -> Node77 [id="edge142_Node000077_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">name</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node76 [id="edge143_Node000076_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::LocalsLocator</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Scope::Var &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node74 [id="edge144_Node000074_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::LocalsLocator</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Scope &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node78 -> Node73 [id="edge145_Node000073_Node000078",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_drop_for_conds</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node78 [id="Node000078",label="std::vector\< std::size_t \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node3 -> Node78 [id="edge146_Node000078_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; std::size_t &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node72 [id="edge147_Node000072_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_symbols</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node79 -> Node72 [id="edge148_Node000072_Node000079",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_values</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node79 [id="Node000079",label="std::vector\< Ark::internal\l::ValTableElem \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node80 -> Node79 [id="edge149_Node000079_Node000080",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node80 [id="Node000080",label="Ark::internal::ValTableElem",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d8/dc4/structArk_1_1internal_1_1ValTableElem.html",tooltip="A Compiler Value class helper to handle multiple types."];
+  Node3 -> Node79 [id="edge150_Node000079_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::ValTable</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;Elem &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node8 -> Node72 [id="edge151_Node000072_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_code_pages</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_temp_pages</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node81 -> Node72 [id="edge152_Node000072_Node000081",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_opened_vars</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node81 [id="Node000081",label="std::stack\< Ark::internal\l::ASTLowerer::Var \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node82 -> Node81 [id="edge153_Node000081_Node000082",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node82 [id="Node000082",label="Ark::internal::ASTLowerer::Var",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$df/d93/structArk_1_1internal_1_1ASTLowerer_1_1Var.html",tooltip=" "];
+  Node6 -> Node82 [id="edge154_Node000082_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">name</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node47 -> Node81 [id="edge155_Node000081_Node000047",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::ASTLowerer</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Var &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node83 -> Node1 [id="edge156_Node000001_Node000083",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ir_inliner</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node83 [id="Node000083",label="Ark::internal::IRInliner",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$dd/d70/classArk_1_1internal_1_1IRInliner.html",tooltip=" "];
+  Node44 -> Node83 [id="edge157_Node000083_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 -> Node83 [id="edge158_Node000083_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ir</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node83 [id="edge159_Node000083_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_symbols</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node79 -> Node83 [id="edge160_Node000083_Node000079",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_values</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node84 -> Node83 [id="edge161_Node000083_Node000084",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_funcs</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node84 [id="Node000084",label="std::vector\< Ark::internal\l::BlockInfo \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node85 -> Node84 [id="edge162_Node000084_Node000085",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node85 [id="Node000085",label="Ark::internal::BlockInfo",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d1/df3/structArk_1_1internal_1_1BlockInfo.html",tooltip=" "];
+  Node6 -> Node85 [id="edge163_Node000085_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">name</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node84 [id="edge164_Node000084_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::BlockInfo &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node86 -> Node83 [id="edge165_Node000083_Node000086",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_symbols_data</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node86 [id="Node000086",label="std::unordered_map\l\< long, Ark::internal\l::SymbolData \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node87 -> Node86 [id="edge166_Node000086_Node000087",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node87 [id="Node000087",label="Ark::internal::SymbolData",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d5/dbf/structArk_1_1internal_1_1SymbolData.html",tooltip=" "];
+  Node6 -> Node87 [id="edge167_Node000087_Node000006",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">name</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node34 -> Node86 [id="edge168_Node000086_Node000034",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; long, Ark::internal</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::SymbolData &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node88 -> Node1 [id="edge169_Node000001_Node000088",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ir_optimizer</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node88 [id="Node000088",label="Ark::internal::IROptimizer",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d85/classArk_1_1internal_1_1IROptimizer.html",tooltip=" "];
+  Node44 -> Node88 [id="edge170_Node000088_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node89 -> Node88 [id="edge171_Node000088_Node000089",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ruleset</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node89 [id="Node000089",label="std::vector\< Ark::internal\l::IROptimizer::Rule \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node90 -> Node89 [id="edge172_Node000089_Node000090",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">elements</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node90 [id="Node000090",label="Ark::internal::IROptimizer\l::Rule",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$da/d1e/structArk_1_1internal_1_1IROptimizer_1_1Rule.html",tooltip=" "];
+  Node91 -> Node90 [id="edge173_Node000090_Node000091",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">expected</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node91 [id="Node000091",label="std::vector\< Instruction \>",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",tooltip=" "];
+  Node3 -> Node91 [id="edge174_Node000091_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Instruction &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node3 -> Node89 [id="edge175_Node000089_Node000003",dir="back",color="orange",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&lt; Ark::internal::IROptimizer</TD></TR>
+<TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">&nbsp;&nbsp;::Rule &gt;</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node8 -> Node88 [id="edge176_Node000088_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ir</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node88 [id="edge177_Node000088_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_symbols</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node79 -> Node88 [id="edge178_Node000088_Node000079",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_values</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node92 -> Node1 [id="edge179_Node000001_Node000092",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ir_compiler</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node92 [id="Node000092",label="Ark::internal::IRCompiler",height=0.2,width=0.4,color="gray40", fillcolor="white", style="filled",URL="$d0/da1/classArk_1_1internal_1_1IRCompiler.html",tooltip=" "];
+  Node44 -> Node92 [id="edge180_Node000092_Node000044",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node12 -> Node92 [id="edge181_Node000092_Node000012",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_bytecode</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node8 -> Node92 [id="edge182_Node000092_Node000008",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_ir</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
+  Node5 -> Node92 [id="edge183_Node000092_Node000005",dir="back",color="darkorchid3",style="dashed",tooltip=" ",label=<<TABLE CELLBORDER="0" BORDER="0"><TR><TD VALIGN="top" ALIGN="LEFT" CELLPADDING="1" CELLSPACING="0">m_filenames</TD></TR>
+</TABLE>> ,fontcolor="grey" ];
 }

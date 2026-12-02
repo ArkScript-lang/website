@@ -27,11 +27,8 @@ var classArk_1_1internal_1_1IR_1_1Entity =
     [ "m_inst", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#ad3502d8f25f690b606108a5c918c473f", null ],
     [ "m_kind", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a1659702ec9fe252b986a5219450f4abb", null ],
     [ "m_label", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a528a7d59fee524de5cec4e73b93aa65f", null ],
-    [ "m_metadata", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#af1060c6089d9e4b4f9f99bab2c5b509b", null ],
+    [ "m_metadata", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#ae9369ca8d0a4f4f680ae37c157ddec2a", null ],
     [ "m_primary_arg", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a33413f798c59de12800767e8917cc03a", null ],
     [ "m_secondary_arg", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a66e6b1350440559739759b8954888c44", null ],
-    [ "m_tertiary_arg", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a04b9d6e52cf3c4aac6a4abfd70f22806", null ],
-    [ "related_res_id", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a2162063fa51ba11697ead53c6b7bb8e1", null ],
-    [ "source_file", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a6b23d21a8138804fa35d75bfc751b85d", null ],
-    [ "source_line", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a7db5922d4a3ea9c32a6088600c0d0065", null ]
+    [ "m_tertiary_arg", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html#a04b9d6e52cf3c4aac6a4abfd70f22806", null ]
 ];

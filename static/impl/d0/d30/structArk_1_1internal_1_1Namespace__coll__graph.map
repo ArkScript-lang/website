@@ -1,26 +1,33 @@
 <map id="Ark::internal::Namespace" name="Ark::internal::Namespace">
-<area shape="rect" id="Node000001" title=" " alt="" coords="394,420,563,446"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="464,109,543,135"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="523,146,548,186,571,239,580,269,584,299,583,329,575,358,563,379,546,397,508,422,505,417,542,393,559,376,570,356,578,328,578,299,574,270,566,241,543,189,519,149"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="396,324,561,350"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="503,150,482,324,477,323,498,150"/>
-<area shape="rect" id="Node000008" href="$dc/d9e/classArk_1_1internal_1_1Node.html" title="A node of an Abstract Syntax Tree for ArkScript." alt="" coords="309,228,439,253"/>
-<area shape="poly" id="edge11_Node000008_Node000002" title=" " alt="" coords="449,127,410,137,392,147,378,160,370,176,368,194,373,227,368,228,363,194,365,175,374,157,389,142,408,132,448,122"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="441,5,566,46"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="506,61,506,109,501,109,501,61"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="481,365,481,419,476,419,476,365"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="170,228,285,253"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="235,268,240,280,249,290,281,308,310,312,343,311,384,314,420,321,419,326,383,319,343,316,310,317,279,314,245,294,236,283,230,270"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="154,109,192,135"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="187,148,224,226,219,228,183,150"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="5,228,146,253"/>
-<area shape="poly" id="edge13_Node000011_Node000006" title=" " alt="" coords="155,149,88,229,84,225,151,145"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="232,316,372,357"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="354,362,457,417,454,422,351,367"/>
-<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="360,267,340,294,321,318,317,314,336,291,355,264"/>
-<area shape="rect" id="Node000009" href="$dc/dda/structArk_1_1internal_1_1FileSpan.html" title="Describes a span for a node/atom in a file, its start position and end position." alt="" coords="226,109,376,135"/>
-<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="297,150,296,177,304,202,316,215,332,225,329,229,313,219,300,205,291,178,292,150"/>
-<area shape="rect" id="Node000010" href="$d7/df6/structArk_1_1internal_1_1FilePos.html" title=" " alt="" coords="229,13,372,38"/>
-<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="304,54,304,108,298,108,298,54"/>
-<area shape="poly" id="edge12_Node000007_Node000011" title=" " alt="" coords="77,268,79,281,85,290,108,304,145,314,233,328,232,333,144,320,106,309,82,294,74,283,71,270"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="1467,226,1637,252"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="293,138,372,164"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="372,129,430,103,505,76,590,55,634,48,678,46,1288,46,1333,52,1375,68,1415,91,1451,119,1509,179,1544,227,1539,225,1505,182,1447,123,1412,96,1373,73,1331,57,1287,51,678,51,635,54,591,60,507,81,432,108,375,134"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="596,238,762,264"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="388,160,573,199,617,217,656,238,651,238,615,222,572,205,388,165"/>
+<area shape="rect" id="Node000008" href="$da/d03/structArk_1_1internal_1_1Import.html" title=" " alt="" coords="957,268,1094,294"/>
+<area shape="poly" id="edge9_Node000008_Node000002" title=" " alt="" coords="387,144,475,141,573,146,676,159,756,174,834,196,933,230,971,247,1005,268,999,267,968,252,931,235,833,201,755,179,675,164,572,151,475,147,389,149"/>
+<area shape="rect" id="Node000010" href="$dc/d9e/classArk_1_1internal_1_1Node.html" title="A node of an Abstract Syntax Tree for ArkScript." alt="" coords="614,401,744,427"/>
+<area shape="poly" id="edge16_Node000010_Node000002" title=" " alt="" coords="349,175,384,225,407,249,433,269,452,278,469,282,502,282,535,281,553,285,574,294,607,318,635,347,673,402,668,400,631,351,603,322,571,299,552,291,534,287,502,287,469,287,451,283,431,273,403,253,380,228,348,180"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="14,131,140,172"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="154,149,295,149,291,153,156,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="776,236,786,235,970,227,1114,228,1443,235,1470,238,1464,238,1443,241,1114,233,970,233,786,241,777,241"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="732,266,786,279,875,285,960,286,954,286,875,290,785,284,732,272"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="275,352,390,378"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="406,350,507,332,571,317,621,291,659,266,664,263,624,295,573,322,508,337,407,355"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="1204,260,1368,301"/>
+<area shape="poly" id="edge11_Node000007_Node000005" title=" " alt="" coords="406,358,706,337,1095,303,1206,292,1201,293,1095,309,707,343,407,363"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="58,434,96,460"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="112,447,171,443,203,435,232,421,240,414,244,406,248,396,256,387,274,379,279,377,259,391,252,399,248,408,244,417,235,426,205,440,172,448,112,452"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="432,461,572,487"/>
+<area shape="poly" id="edge18_Node000013_Node000006" title=" " alt="" coords="111,456,173,470,241,477,311,479,429,479,435,479,311,485,241,482,172,476,111,461"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="1383,267,1443,258,1485,253,1490,252,1444,264,1384,272"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="1109,278,1206,280,1201,281,1110,283"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="956,400,1095,441"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="1110,403,1233,375,1301,356,1367,333,1458,291,1527,253,1532,252,1461,295,1369,338,1303,361,1234,380,1111,408"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="760,413,958,419,953,419,760,418"/>
+<area shape="rect" id="Node000011" href="$dc/dda/structArk_1_1internal_1_1FileSpan.html" title="Describes a span for a node/atom in a file, its start position and end position." alt="" coords="258,401,408,427"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="423,411,616,414,611,414,424,417"/>
+<area shape="rect" id="Node000012" href="$d7/df6/structArk_1_1internal_1_1FilePos.html" title=" " alt="" coords="5,354,149,380"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="164,380,261,399,256,402,164,386"/>
+<area shape="poly" id="edge17_Node000009_Node000013" title=" " alt="" coords="588,470,761,460,863,446,953,434,958,433,864,452,762,465,588,475"/>
 </map>

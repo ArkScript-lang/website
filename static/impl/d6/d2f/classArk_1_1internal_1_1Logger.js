@@ -11,7 +11,7 @@ var classArk_1_1internal_1_1Logger =
     [ "shouldInfo", "d6/d2f/classArk_1_1internal_1_1Logger.html#ad66ba11a4773ce0c546493f725de7123", null ],
     [ "shouldTrace", "d6/d2f/classArk_1_1internal_1_1Logger.html#a1ab2b2000df96d6313ab104457a836ec", null ],
     [ "trace", "d6/d2f/classArk_1_1internal_1_1Logger.html#a890acb9b36f8f8842388db7a5eb8c860", null ],
-    [ "traceEnd", "d6/d2f/classArk_1_1internal_1_1Logger.html#a270256bdf7dc31a854b4ef383541194e", null ],
+    [ "traceEnd", "d6/d2f/classArk_1_1internal_1_1Logger.html#a73287ae2302836b8c76115b169f9f07a", null ],
     [ "traceStart", "d6/d2f/classArk_1_1internal_1_1Logger.html#add47ee9034daa4420a9ae882ae94ff68", null ],
     [ "warn", "d6/d2f/classArk_1_1internal_1_1Logger.html#ad0b734f72748b92eb873728313e99cdb", null ],
     [ "m_active_traces", "d6/d2f/classArk_1_1internal_1_1Logger.html#adc1164ac0710fd8b28f1c897bbf6d40c", null ],

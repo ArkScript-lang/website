@@ -14,6 +14,7 @@ var classArk_1_1Welder =
     [ "registerSymbol", "d7/da8/classArk_1_1Welder.html#a285d96d9050f4123ca6cb0079dccc99f", null ],
     [ "saveBytecodeToFile", "d7/da8/classArk_1_1Welder.html#abe215f803d20ae6056dd28cdb06e52f5", null ],
     [ "textualIR", "d7/da8/classArk_1_1Welder.html#a380075a45e47016222fb9a65050d87cd", null ],
+    [ "Ark::State", "d7/da8/classArk_1_1Welder.html#a69ee1774c600b33e65c301fe3f1971fc", null ],
     [ "m_ast_optimizer", "d7/da8/classArk_1_1Welder.html#aca9623c9c6ad7fafaf2a6f05f23ed88f", null ],
     [ "m_bytecode", "d7/da8/classArk_1_1Welder.html#af7e25b21c2e880a9d7d531f109d2fa23", null ],
     [ "m_computed_ast", "d7/da8/classArk_1_1Welder.html#a0a525fb73d83fd3fe68fe18bd0f91e46", null ],
@@ -30,5 +31,6 @@ var classArk_1_1Welder =
     [ "m_macro_processor", "d7/da8/classArk_1_1Welder.html#ab31ba4e65ad587a433554573e77f27f9", null ],
     [ "m_name_resolver", "d7/da8/classArk_1_1Welder.html#a735a690f5d155981fffbc71b557c25b0", null ],
     [ "m_parser", "d7/da8/classArk_1_1Welder.html#a9723197f86a0ff2434256d712422be99", null ],
-    [ "m_root_file", "d7/da8/classArk_1_1Welder.html#a8bb44d9095e10a0a3134937d03e39646", null ]
+    [ "m_root_file", "d7/da8/classArk_1_1Welder.html#a8bb44d9095e10a0a3134937d03e39646", null ],
+    [ "m_stats", "d7/da8/classArk_1_1Welder.html#a794e1f2b69ee841fa894a597be01e27c", null ]
 ];

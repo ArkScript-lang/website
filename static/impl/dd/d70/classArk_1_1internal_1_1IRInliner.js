@@ -4,7 +4,7 @@ var classArk_1_1internal_1_1IRInliner =
       [ "Symbol", "dd/d70/classArk_1_1internal_1_1IRInliner.html#ab0d8ea0b86c7161f8d13a66dc97008c4a02c86eb2792f3262c21d030a87e19793", null ],
       [ "Constant", "dd/d70/classArk_1_1internal_1_1IRInliner.html#ab0d8ea0b86c7161f8d13a66dc97008c4acb17869fe51048b5a5c4c6106551a255", null ]
     ] ],
-    [ "IRInliner", "dd/d70/classArk_1_1internal_1_1IRInliner.html#a71c20afa5cee069c1abb65bd98bb3cf0", null ],
+    [ "IRInliner", "dd/d70/classArk_1_1internal_1_1IRInliner.html#ad5eabad9ef24d984c269fe19a3db8f48", null ],
     [ "blockToInlineInCall", "dd/d70/classArk_1_1internal_1_1IRInliner.html#a9088ce49a619529dc6b45da2d95659d1", null ],
     [ "canBeInlined", "dd/d70/classArk_1_1internal_1_1IRInliner.html#a82c1a446230a86b9204e134c597c21ce", null ],
     [ "extractPagesMetadata", "dd/d70/classArk_1_1internal_1_1IRInliner.html#a2d5944f0e2375e166d86470e6e171836", null ],

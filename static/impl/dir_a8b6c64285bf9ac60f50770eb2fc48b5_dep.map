@@ -1,34 +1,34 @@
 <map id="/Users/fola/Documents/ArkScript/Ark/include/Ark" name="/Users/fola/Documents/ArkScript/Ark/include/Ark">
 <area shape="rect" id="node3" href="dir_e4f19535f57335fb80a0267cec25bf70.html" title="Compiler" alt="" coords="97,137,170,162"/>
-<area shape="poly" id="edge4" href="dir_000000_000008.html" alt="" coords="109,87,124,122,119,124,104,89"/>
-<area shape="rect" id="edge4-headlabel" href="dir_000000_000008.html" title="30" alt="" coords="121,109,135,124"/>
+<area shape="poly" id="edge4" href="dir_000000_000008.html" alt="" coords="107,86,125,123,119,123,106,91"/>
+<area shape="rect" id="edge4-headlabel" href="dir_000000_000008.html" title="31" alt="" coords="121,109,135,124"/>
 <area shape="rect" id="node4" href="dir_d05504aa0714508559a2ff50247d1ab2.html" title="Error" alt="" coords="65,210,114,236"/>
-<area shape="poly" id="edge3" href="dir_000000_000010.html" alt="" coords="100,89,88,137,87,167,88,195,83,196,81,167,83,136,95,88"/>
+<area shape="poly" id="edge3" href="dir_000000_000010.html" alt="" coords="98,86,88,137,87,167,88,196,83,195,81,167,83,136,97,91"/>
 <area shape="rect" id="edge3-headlabel" href="dir_000000_000010.html" title="4" alt="" coords="90,184,97,199"/>
 <area shape="rect" id="node5" href="dir_33906bab6f1f9d0f271eb499b90a96b5.html" title="Utils" alt="" coords="68,284,116,310"/>
-<area shape="poly" id="edge2" href="dir_000000_000030.html" alt="" coords="96,90,80,116,63,152,53,194,52,215,56,235,74,270,69,273,51,237,47,215,48,193,58,150,75,113,91,87"/>
-<area shape="rect" id="edge2-headlabel" href="dir_000000_000030.html" title="39" alt="" coords="70,256,84,271"/>
+<area shape="poly" id="edge2" href="dir_000000_000030.html" alt="" coords="92,91,80,116,63,152,53,194,52,215,56,235,74,271,69,272,51,237,47,215,48,193,58,150,75,113,94,86"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000000_000030.html" title="40" alt="" coords="70,256,84,271"/>
 <area shape="rect" id="node6" href="dir_222307dbf92126e8e24c7a501f533901.html" title="VM" alt="" coords="166,210,207,236"/>
-<area shape="poly" id="edge1" href="dir_000000_000034.html" alt="" coords="123,83,156,103,172,118,185,135,194,166,194,195,188,195,188,166,180,138,168,121,153,108,120,88"/>
+<area shape="poly" id="edge1" href="dir_000000_000034.html" alt="" coords="121,83,156,103,172,118,185,135,194,166,194,196,189,194,188,166,180,138,168,121,153,108,122,88"/>
 <area shape="rect" id="edge1-headlabel" href="dir_000000_000034.html" title="18" alt="" coords="193,186,207,201"/>
 <area shape="rect" id="node2" href="dir_e4e3cacaa047e3554112dad79d53bc60.html" title="Builtins" alt="" coords="144,284,208,310"/>
-<area shape="poly" id="edge5" href="dir_000006_000034.html" alt="" coords="182,283,189,251,194,252,187,284"/>
+<area shape="poly" id="edge5" href="dir_000006_000034.html" alt="" coords="183,282,189,253,193,250,187,285"/>
 <area shape="rect" id="edge5-headlabel" href="dir_000006_000034.html" title="1" alt="" coords="179,247,186,262"/>
-<area shape="poly" id="edge8" href="dir_000008_000010.html" alt="" coords="121,164,99,198,94,195,117,161"/>
+<area shape="poly" id="edge8" href="dir_000008_000010.html" alt="" coords="118,165,99,198,94,195,121,160"/>
 <area shape="rect" id="edge8-headlabel" href="dir_000008_000010.html" title="1" alt="" coords="102,190,109,205"/>
-<area shape="poly" id="edge7" href="dir_000008_000030.html" alt="" coords="137,163,136,196,129,237,112,272,107,270,124,235,131,196,131,163"/>
-<area shape="rect" id="edge7-headlabel" href="dir_000008_000030.html" title="23" alt="" coords="111,266,125,281"/>
-<area shape="poly" id="edge6" href="dir_000008_000034.html" alt="" coords="137,161,163,197,159,200,133,164"/>
+<area shape="poly" id="edge7" href="dir_000008_000030.html" alt="" coords="135,160,136,196,129,237,112,273,107,269,124,235,131,196,133,165"/>
+<area shape="rect" id="edge7-headlabel" href="dir_000008_000030.html" title="24" alt="" coords="111,266,125,281"/>
+<area shape="poly" id="edge6" href="dir_000008_000034.html" alt="" coords="136,160,163,199,158,199,135,165"/>
 <area shape="rect" id="edge6-headlabel" href="dir_000008_000034.html" title="1" alt="" coords="161,183,168,198"/>
-<area shape="poly" id="edge10" href="dir_000010_000008.html" alt="" coords="101,208,124,175,128,178,106,211"/>
+<area shape="poly" id="edge10" href="dir_000010_000008.html" alt="" coords="102,208,125,178,128,174,106,211"/>
 <area shape="rect" id="edge10-headlabel" href="dir_000010_000008.html" title="1" alt="" coords="114,168,121,183"/>
-<area shape="poly" id="edge9" href="dir_000010_000030.html" alt="" coords="92,236,94,268,88,269,87,236"/>
+<area shape="poly" id="edge9" href="dir_000010_000030.html" alt="" coords="91,234,94,269,88,268,88,239"/>
 <area shape="rect" id="edge9-headlabel" href="dir_000010_000030.html" title="7" alt="" coords="96,258,103,273"/>
-<area shape="poly" id="edge12" href="dir_000034_000006.html" alt="" coords="181,237,174,269,169,268,175,236"/>
+<area shape="poly" id="edge12" href="dir_000034_000006.html" alt="" coords="180,234,174,270,169,267,176,238"/>
 <area shape="rect" id="edge12-headlabel" href="dir_000034_000006.html" title="2" alt="" coords="176,258,183,273"/>
-<area shape="poly" id="edge13" href="dir_000034_000008.html" alt="" coords="182,211,157,176,161,172,187,208"/>
+<area shape="poly" id="edge13" href="dir_000034_000008.html" alt="" coords="182,210,159,177,160,171,187,210"/>
 <area shape="rect" id="edge13-headlabel" href="dir_000034_000008.html" title="1" alt="" coords="151,174,158,189"/>
-<area shape="poly" id="edge11" href="dir_000034_000030.html" alt="" coords="172,239,122,277,118,272,169,234"/>
+<area shape="poly" id="edge11" href="dir_000034_000030.html" alt="" coords="173,235,122,277,119,272,168,238"/>
 <area shape="rect" id="edge11-headlabel" href="dir_000034_000030.html" title="8" alt="" coords="124,272,131,287"/>
 <area shape="rect" id="clust2" href="dir_a8b6c64285bf9ac60f50770eb2fc48b5.html" alt="" coords="27,52,219,320"/>
 <area shape="rect" id="clust1" href="dir_d44c64559bbebec7f509842c48db8b23.html" title="include" alt="" coords="16,16,229,331"/>

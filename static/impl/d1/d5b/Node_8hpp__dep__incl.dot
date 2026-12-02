@@ -84,7 +84,7 @@ digraph "/Users/fola/Documents/ArkScript/Ark/include/Ark/Compiler/AST/Node.hpp"
   Node32 [id="Node000032",label="/Users/fola/Documents\l/ArkScript/Ark/src/arkreactor\l/Compiler/Macros/MacroScope.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$df/d82/MacroScope_8cpp.html",tooltip=" "];
   Node1 -> Node31 [id="edge46_Node000001_Node000031",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node1 -> Node33 [id="edge47_Node000001_Node000033",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node33 [id="Node000033",label="/Users/fola/Documents\l/ArkScript/Ark/include\l/Ark/Compiler/NameResolution\l/NameResolutionPass.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d4/de8/NameResolutionPass_8hpp.html",tooltip="Resolves names and fully qualify them in the AST (prefixing them with the package they are from)"];
+  Node33 [id="Node000033",label="/Users/fola/Documents\l/ArkScript/Ark/include\l/Ark/Compiler/NameResolution\l/NameResolutionPass.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d4/de8/NameResolutionPass_8hpp.html",tooltip="Resolves names and fully qualify them in the AST (prefixing them with the package they are from)."];
   Node33 -> Node3 [id="edge48_Node000033_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node33 -> Node34 [id="edge49_Node000033_Node000034",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node34 [id="Node000034",label="/Users/fola/Documents\l/ArkScript/Ark/src/arkreactor\l/Compiler/NameResolution/NameResolution\lPass.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$de/dd7/NameResolutionPass_8cpp.html",tooltip=" "];
@@ -110,7 +110,7 @@ digraph "/Users/fola/Documents/ArkScript/Ark/include/Ark/Compiler/AST/Node.hpp"
   Node40 -> Node41 [id="edge63_Node000040_Node000041",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node41 [id="Node000041",label="/Users/fola/Documents\l/ArkScript/Ark/src/arkreactor\l/Compiler/IntermediateRepresentation\l/IRInliner.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$da/da2/IRInliner_8cpp.html",tooltip=" "];
   Node37 -> Node42 [id="edge64_Node000037_Node000042",dir="back",color="steelblue1",style="solid",tooltip=" "];
-  Node42 [id="Node000042",label="/Users/fola/Documents\l/ArkScript/Ark/include\l/Ark/Compiler/IntermediateRepresentation\l/IROptimizer.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d0/de2/IROptimizer_8hpp.html",tooltip="Optimize IR based on IR entity grouped by 2 (or more)"];
+  Node42 [id="Node000042",label="/Users/fola/Documents\l/ArkScript/Ark/include\l/Ark/Compiler/IntermediateRepresentation\l/IROptimizer.hpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d0/de2/IROptimizer_8hpp.html",tooltip="Optimize IR based on IR entity grouped by 2 (or more)."];
   Node42 -> Node3 [id="edge65_Node000042_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node42 -> Node43 [id="edge66_Node000042_Node000043",dir="back",color="steelblue1",style="solid",tooltip=" "];
   Node43 [id="Node000043",label="/Users/fola/Documents\l/ArkScript/Ark/src/arkreactor\l/Compiler/IntermediateRepresentation\l/IROptimizer.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$d0/da9/IROptimizer_8cpp.html",tooltip=" "];

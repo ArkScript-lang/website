@@ -3,9 +3,9 @@ var TypeChecker_8hpp =
     [ "Ark::types::Typedef", "d9/dbf/structArk_1_1types_1_1Typedef.html", "d9/dbf/structArk_1_1types_1_1Typedef" ],
     [ "Ark::types::Contract", "d3/dfb/structArk_1_1types_1_1Contract.html", "d3/dfb/structArk_1_1types_1_1Contract" ],
     [ "Ark::types::TypeCheckingError", "dd/d29/classArk_1_1types_1_1TypeCheckingError.html", "dd/d29/classArk_1_1types_1_1TypeCheckingError" ],
-    [ "AllSame", "db/d5e/TypeChecker_8hpp.html#a24a91abd28de20d56b563bf04cf88487", null ],
-    [ "check", "db/d5e/TypeChecker_8hpp.html#a0a72142902488423fc6eef630744bc0a", null ],
-    [ "checkN", "db/d5e/TypeChecker_8hpp.html#aedb9d13f4778f07f70a26a3425962de4", null ],
-    [ "checkN", "db/d5e/TypeChecker_8hpp.html#aca5d8f6efe7b0ea10d68b058b18362f9", null ],
-    [ "generateError", "db/d5e/TypeChecker_8hpp.html#aa4739b76bd748d828b89c2031659e7a7", null ]
+    [ "Ark::types::details::AllSame", "d1/dcb/namespaceArk_1_1types_1_1details.html#a24a91abd28de20d56b563bf04cf88487", null ],
+    [ "Ark::types::check", "d4/d7c/namespaceArk_1_1types.html#a0a72142902488423fc6eef630744bc0a", null ],
+    [ "Ark::types::details::checkN", "d1/dcb/namespaceArk_1_1types_1_1details.html#aedb9d13f4778f07f70a26a3425962de4", null ],
+    [ "Ark::types::details::checkN", "d1/dcb/namespaceArk_1_1types_1_1details.html#aca5d8f6efe7b0ea10d68b058b18362f9", null ],
+    [ "Ark::types::generateError", "d4/d7c/namespaceArk_1_1types.html#aa4739b76bd748d828b89c2031659e7a7", null ]
 ];

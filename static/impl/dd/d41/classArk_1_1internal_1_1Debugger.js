@@ -1,8 +1,8 @@
 var classArk_1_1internal_1_1Debugger =
 [
-    [ "Command", "d5/d72/structArk_1_1internal_1_1Debugger_1_1Command.html", "d5/d72/structArk_1_1internal_1_1Debugger_1_1Command" ],
     [ "CommandArgs", "d0/d39/structArk_1_1internal_1_1Debugger_1_1CommandArgs.html", "d0/d39/structArk_1_1internal_1_1Debugger_1_1CommandArgs" ],
     [ "StartsWith", "de/dd5/structArk_1_1internal_1_1Debugger_1_1StartsWith.html", "de/dd5/structArk_1_1internal_1_1Debugger_1_1StartsWith" ],
+    [ "Command", "d5/d72/structArk_1_1internal_1_1Debugger_1_1Command.html", "d5/d72/structArk_1_1internal_1_1Debugger_1_1Command" ],
     [ "Debugger", "dd/d41/classArk_1_1internal_1_1Debugger.html#a6f903b2e09731995c41931d80ef583cd", null ],
     [ "Debugger", "dd/d41/classArk_1_1internal_1_1Debugger.html#ae02cadd7cbc41dad56d18818c76fb11f", null ],
     [ "compile", "dd/d41/classArk_1_1internal_1_1Debugger.html#af42303b0b710853a44a72b2bc614b628", null ],

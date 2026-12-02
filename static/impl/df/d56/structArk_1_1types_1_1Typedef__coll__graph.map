@@ -1,13 +1,13 @@
 <map id="Ark::types::Typedef" name="Ark::types::Typedef">
-<area shape="rect" id="Node000001" title="A type definition within a contract." alt="" coords="74,286,209,312"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="28,198,108,223"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,233,133,284,129,288,86,237"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,94,131,135"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="71,150,71,197,65,197,65,150"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="132,198,300,223"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="198,237,154,288,150,284,194,233"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="158,102,274,127"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="219,143,219,197,213,197,213,143"/>
+<area shape="rect" id="Node000001" title="A type definition within a contract." alt="" coords="74,310,209,336"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="28,214,108,239"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,249,134,309,129,310,85,254"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,102,131,143"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="69,156,71,214,65,213,67,161"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="132,214,300,239"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="200,251,153,312,149,308,195,252"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="158,110,274,135"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="218,149,219,214,213,212,214,153"/>
 <area shape="rect" id="Node000006" title=" " alt="" coords="197,5,235,31"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="219,47,219,101,213,101,213,47"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="217,44,219,110,213,108,215,49"/>
 </map>

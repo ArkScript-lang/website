@@ -12,8 +12,8 @@ var annotated_dup =
           [ "DecomposedDouble", "d3/dc3/structArk_1_1internal_1_1ieee754_1_1DecomposedDouble.html", "d3/dc3/structArk_1_1internal_1_1ieee754_1_1DecomposedDouble" ]
         ] ],
         [ "IR", "dc/d02/namespaceArk_1_1internal_1_1IR.html", [
-          [ "Block", "dc/d26/structArk_1_1internal_1_1IR_1_1Block.html", "dc/d26/structArk_1_1internal_1_1IR_1_1Block" ],
-          [ "Entity", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity" ]
+          [ "Entity", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity.html", "dc/d35/classArk_1_1internal_1_1IR_1_1Entity" ],
+          [ "Block", "dc/d26/structArk_1_1internal_1_1IR_1_1Block.html", "dc/d26/structArk_1_1internal_1_1IR_1_1Block" ]
         ] ],
         [ "Arg", "d3/d98/structArk_1_1internal_1_1Arg.html", "d3/d98/structArk_1_1internal_1_1Arg" ],
         [ "ASTLowerer", "d3/d57/classArk_1_1internal_1_1ASTLowerer.html", "d3/d57/classArk_1_1internal_1_1ASTLowerer" ],
@@ -65,11 +65,14 @@ var annotated_dup =
         [ "PageCreationData", "d5/d76/structArk_1_1internal_1_1PageCreationData.html", "d5/d76/structArk_1_1internal_1_1PageCreationData" ],
         [ "Parser", "d9/d0c/classArk_1_1internal_1_1Parser.html", "d9/d0c/classArk_1_1internal_1_1Parser" ],
         [ "Pass", "da/d7b/classArk_1_1internal_1_1Pass.html", "da/d7b/classArk_1_1internal_1_1Pass" ],
+        [ "QualifiedName", "dc/dfa/structArk_1_1internal_1_1QualifiedName.html", "dc/dfa/structArk_1_1internal_1_1QualifiedName" ],
         [ "SavedState", "dd/d2a/structArk_1_1internal_1_1SavedState.html", "dd/d2a/structArk_1_1internal_1_1SavedState" ],
+        [ "ScopeAndOrigin", "d1/dbb/structArk_1_1internal_1_1ScopeAndOrigin.html", "d1/dbb/structArk_1_1internal_1_1ScopeAndOrigin" ],
         [ "ScopeResolver", "dd/d92/classArk_1_1internal_1_1ScopeResolver.html", "dd/d92/classArk_1_1internal_1_1ScopeResolver" ],
         [ "ScopeView", "d2/ddd/classArk_1_1internal_1_1ScopeView.html", "d2/ddd/classArk_1_1internal_1_1ScopeView" ],
         [ "SharedLibrary", "d0/d8a/classArk_1_1internal_1_1SharedLibrary.html", "d0/d8a/classArk_1_1internal_1_1SharedLibrary" ],
         [ "StaticScope", "d3/d8e/classArk_1_1internal_1_1StaticScope.html", "d3/d8e/classArk_1_1internal_1_1StaticScope" ],
+        [ "Statistics", "d2/db1/classArk_1_1internal_1_1Statistics.html", "d2/db1/classArk_1_1internal_1_1Statistics" ],
         [ "SymbolData", "d5/dbf/structArk_1_1internal_1_1SymbolData.html", "d5/dbf/structArk_1_1internal_1_1SymbolData" ],
         [ "SymbolExecutor", "d5/dae/classArk_1_1internal_1_1SymbolExecutor.html", "d5/dae/classArk_1_1internal_1_1SymbolExecutor" ],
         [ "TracedInstruction", "d4/d17/structArk_1_1internal_1_1TracedInstruction.html", "d4/d17/structArk_1_1internal_1_1TracedInstruction" ],
@@ -80,9 +83,9 @@ var annotated_dup =
         [ "Word", "d3/d52/structArk_1_1internal_1_1Word.html", "d3/d52/structArk_1_1internal_1_1Word" ]
       ] ],
       [ "types", "d4/d7c/namespaceArk_1_1types.html", [
+        [ "Typedef", "d9/dbf/structArk_1_1types_1_1Typedef.html", "d9/dbf/structArk_1_1types_1_1Typedef" ],
         [ "Contract", "d3/dfb/structArk_1_1types_1_1Contract.html", "d3/dfb/structArk_1_1types_1_1Contract" ],
-        [ "TypeCheckingError", "dd/d29/classArk_1_1types_1_1TypeCheckingError.html", "dd/d29/classArk_1_1types_1_1TypeCheckingError" ],
-        [ "Typedef", "d9/dbf/structArk_1_1types_1_1Typedef.html", "d9/dbf/structArk_1_1types_1_1Typedef" ]
+        [ "TypeCheckingError", "dd/d29/classArk_1_1types_1_1TypeCheckingError.html", "dd/d29/classArk_1_1types_1_1TypeCheckingError" ]
       ] ],
       [ "AssertionFailed", "d3/df9/classArk_1_1AssertionFailed.html", "d3/df9/classArk_1_1AssertionFailed" ],
       [ "BytecodeReader", "d8/d08/classArk_1_1BytecodeReader.html", "d8/d08/classArk_1_1BytecodeReader" ],
@@ -107,14 +110,14 @@ var annotated_dup =
       [ "Welder", "d7/da8/classArk_1_1Welder.html", "d7/da8/classArk_1_1Welder" ]
     ] ],
     [ "std", "d8/dcc/namespacestd.html", [
-      [ "hash< Ark::internal::Closure >", "d3/d1f/structstd_1_1hash_3_01Ark_1_1internal_1_1Closure_01_4.html", "d3/d1f/structstd_1_1hash_3_01Ark_1_1internal_1_1Closure_01_4" ],
-      [ "hash< Ark::internal::Declaration >", "d5/d2b/structstd_1_1hash_3_01Ark_1_1internal_1_1Declaration_01_4.html", "d5/d2b/structstd_1_1hash_3_01Ark_1_1internal_1_1Declaration_01_4" ],
-      [ "hash< Ark::Procedure >", "d7/d62/structstd_1_1hash_3_01Ark_1_1Procedure_01_4.html", "d7/d62/structstd_1_1hash_3_01Ark_1_1Procedure_01_4" ],
-      [ "hash< Ark::UserType >", "df/d7e/structstd_1_1hash_3_01Ark_1_1UserType_01_4.html", "df/d7e/structstd_1_1hash_3_01Ark_1_1UserType_01_4" ],
-      [ "hash< Ark::Value >", "de/db6/structstd_1_1hash_3_01Ark_1_1Value_01_4.html", "de/db6/structstd_1_1hash_3_01Ark_1_1Value_01_4" ],
-      [ "hash< Ark::Value::List_t >", "df/dff/structstd_1_1hash_3_01Ark_1_1Value_1_1List__t_01_4.html", "df/dff/structstd_1_1hash_3_01Ark_1_1Value_1_1List__t_01_4" ],
-      [ "hash< Ark::ValueType >", "d9/d60/structstd_1_1hash_3_01Ark_1_1ValueType_01_4.html", "d9/d60/structstd_1_1hash_3_01Ark_1_1ValueType_01_4" ],
-      [ "hash< std::shared_ptr< Ark::Value::Dict_t > >", "d6/d78/structstd_1_1hash_3_01std_1_1shared__ptr_3_01Ark_1_1Value_1_1Dict__t_01_4_01_4.html", "d6/d78/structstd_1_1hash_3_01std_1_1shared__ptr_3_01Ark_1_1Value_1_1Dict__t_01_4_01_4" ]
+      [ "hash&lt; Ark::internal::Closure &gt;", "d3/d1f/structstd_1_1hash_3_01Ark_1_1internal_1_1Closure_01_4.html", "d3/d1f/structstd_1_1hash_3_01Ark_1_1internal_1_1Closure_01_4" ],
+      [ "hash&lt; Ark::internal::Declaration &gt;", "d5/d2b/structstd_1_1hash_3_01Ark_1_1internal_1_1Declaration_01_4.html", "d5/d2b/structstd_1_1hash_3_01Ark_1_1internal_1_1Declaration_01_4" ],
+      [ "hash&lt; Ark::Procedure &gt;", "d7/d62/structstd_1_1hash_3_01Ark_1_1Procedure_01_4.html", "d7/d62/structstd_1_1hash_3_01Ark_1_1Procedure_01_4" ],
+      [ "hash&lt; Ark::UserType &gt;", "df/d7e/structstd_1_1hash_3_01Ark_1_1UserType_01_4.html", "df/d7e/structstd_1_1hash_3_01Ark_1_1UserType_01_4" ],
+      [ "hash&lt; Ark::Value &gt;", "de/db6/structstd_1_1hash_3_01Ark_1_1Value_01_4.html", "de/db6/structstd_1_1hash_3_01Ark_1_1Value_01_4" ],
+      [ "hash&lt; Ark::Value::List_t &gt;", "df/dff/structstd_1_1hash_3_01Ark_1_1Value_1_1List__t_01_4.html", "df/dff/structstd_1_1hash_3_01Ark_1_1Value_1_1List__t_01_4" ],
+      [ "hash&lt; Ark::ValueType &gt;", "d9/d60/structstd_1_1hash_3_01Ark_1_1ValueType_01_4.html", "d9/d60/structstd_1_1hash_3_01Ark_1_1ValueType_01_4" ],
+      [ "hash&lt; std::shared_ptr&lt; Ark::Value::Dict_t &gt; &gt;", "d6/d78/structstd_1_1hash_3_01std_1_1shared__ptr_3_01Ark_1_1Value_1_1Dict__t_01_4_01_4.html", "d6/d78/structstd_1_1hash_3_01std_1_1shared__ptr_3_01Ark_1_1Value_1_1Dict__t_01_4_01_4" ]
     ] ],
     [ "Formatter", "d9/d43/classFormatter.html", "d9/d43/classFormatter" ],
     [ "FormatterConfig", "dd/dcc/structFormatterConfig.html", "dd/dcc/structFormatterConfig" ],
